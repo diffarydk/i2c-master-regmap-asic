@@ -1,5 +1,10 @@
 # Golden Model Python — Cold-Chain I2C Master Monitor
 
+> **Catatan:** dokumen ini menjelaskan **model penuh** (referensi, kini
+> disimpan di `reference/golden_model_original/`). Model ringkas yang dipakai
+> untuk ASIC ada di `golden_model/` dan dispesifikasikan di
+> `docs/bab3_spesifikasi.md`.
+
 Golden model bit-accurate (fixed-point) untuk verifikasi RTL FPGA dan ASIC
 LibreLane. Model ini mencakup register map, I2C master, model sensor TMP102,
 pipeline pemrosesan suhu (kalibrasi + filter bertingkat), alarm cold-chain,

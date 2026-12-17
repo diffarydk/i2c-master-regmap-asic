@@ -1,0 +1,5 @@
+`verilator_config
+lint_off -rule DECLFILENAME
+lint_off -rule EOFNEWLINE
+lint_off -rule UNDRIVEN -file "/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-06-25/tmp/a16a47a1e8654619b19f4124f9756ab4.bb.v"
+lint_off -rule UNUSEDSIGNAL -file "/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-06-25/tmp/a16a47a1e8654619b19f4124f9756ab4.bb.v"

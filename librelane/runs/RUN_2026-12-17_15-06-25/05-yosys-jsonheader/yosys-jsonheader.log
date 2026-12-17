@@ -1,0 +1,1031 @@
+
+ /----------------------------------------------------------------------------\
+ |  yosys -- Yosys Open SYnthesis Suite                                       |
+ |  Copyright (C) 2012 - 2026  Claire Xenia Wolf <claire@yosyshq.com>         |
+ |  Distributed under an ISC-like license, type "license" to see terms        |
+ \----------------------------------------------------------------------------/
+ Yosys 0.62 (git sha1 7326bb7d6641500ecb285c291a54a662cb1e76cf, clang++ 21.1.2 -fPIC -O3)
+
+1. Executing Verilog-2005 frontend: /home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-06-25/tmp/a16a47a1e8654619b19f4124f9756ab4.bb.v
+Parsing SystemVerilog input from `/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-06-25/tmp/a16a47a1e8654619b19f4124f9756ab4.bb.v' to AST representation.
+Generating RTLIL representation for module `\sky130_ef_sc_hd__decap_12'.
+Generating RTLIL representation for module `\sky130_ef_sc_hd__decap_20_12'.
+Generating RTLIL representation for module `\sky130_ef_sc_hd__decap_40_12'.
+Generating RTLIL representation for module `\sky130_ef_sc_hd__decap_60_12'.
+Generating RTLIL representation for module `\sky130_ef_sc_hd__decap_80_12'.
+Generating RTLIL representation for module `\sky130_ef_sc_hd__fill_12'.
+Generating RTLIL representation for module `\sky130_ef_sc_hd__fill_2'.
+Generating RTLIL representation for module `\sky130_ef_sc_hd__fill_4'.
+Generating RTLIL representation for module `\sky130_ef_sc_hd__fill_8'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a2111o_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a2111o_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a2111o_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a2111oi_0'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a2111oi_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a2111oi_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a2111oi_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a211o_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a211o_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a211o_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a211oi_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a211oi_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a211oi_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a21bo_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a21bo_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a21bo_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a21boi_0'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a21boi_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a21boi_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a21boi_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a21o_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a21o_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a21o_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a21oi_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a21oi_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a21oi_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a221o_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a221o_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a221o_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a221oi_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a221oi_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a221oi_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a222oi_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a22o_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a22o_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a22o_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a22oi_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a22oi_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a22oi_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a2bb2o_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a2bb2o_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a2bb2o_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a2bb2oi_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a2bb2oi_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a2bb2oi_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a311o_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a311o_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a311o_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a311oi_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a311oi_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a311oi_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a31o_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a31o_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a31o_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a31oi_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a31oi_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a31oi_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a32o_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a32o_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a32o_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a32oi_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a32oi_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a32oi_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a41o_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a41o_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a41o_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a41oi_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a41oi_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a41oi_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__and2_0'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__and2_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__and2_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__and2_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__and2b_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__and2b_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__and2b_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__and3_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__and3_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__and3_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__and3b_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__and3b_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__and3b_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__and4_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__and4_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__and4_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__and4b_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__and4b_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__and4b_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__and4bb_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__and4bb_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__and4bb_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__buf_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__buf_12'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__buf_16'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__buf_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__buf_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__buf_6'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__buf_8'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__bufbuf_16'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__bufbuf_8'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__bufinv_16'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__bufinv_8'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__clkbuf_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__clkbuf_16'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__clkbuf_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__clkbuf_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__clkbuf_8'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__clkdlybuf4s15_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__clkdlybuf4s15_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__clkdlybuf4s18_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__clkdlybuf4s18_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__clkdlybuf4s25_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__clkdlybuf4s25_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__clkdlybuf4s50_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__clkdlybuf4s50_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__clkinv_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__clkinv_16'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__clkinv_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__clkinv_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__clkinv_8'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__clkinvlp_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__clkinvlp_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__conb_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__decap_12'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__decap_3'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__decap_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__decap_6'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__decap_8'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dfbbn_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dfbbn_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dfbbp_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dfrbp_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dfrbp_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dfrtn_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dfrtp_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dfrtp_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dfrtp_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dfsbp_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dfsbp_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dfstp_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dfstp_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dfstp_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dfxbp_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dfxbp_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dfxtp_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dfxtp_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dfxtp_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__diode_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dlclkp_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dlclkp_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dlclkp_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dlrbn_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dlrbn_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dlrbp_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dlrbp_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dlrtn_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dlrtn_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dlrtn_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dlrtp_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dlrtp_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dlrtp_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dlxbn_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dlxbn_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dlxbp_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dlxtn_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dlxtn_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dlxtn_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dlxtp_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dlygate4sd1_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dlygate4sd2_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dlygate4sd3_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dlymetal6s2s_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dlymetal6s4s_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dlymetal6s6s_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__ebufn_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__ebufn_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__ebufn_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__ebufn_8'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__edfxbp_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__edfxtp_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__einvn_0'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__einvn_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__einvn_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__einvn_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__einvn_8'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__einvp_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__einvp_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__einvp_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__einvp_8'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__fa_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__fa_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__fa_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__fah_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__fahcin_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__fahcon_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__fill_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__fill_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__fill_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__fill_8'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__ha_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__ha_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__ha_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__inv_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__inv_12'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__inv_16'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__inv_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__inv_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__inv_6'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__inv_8'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__lpflow_bleeder_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__lpflow_clkbufkapwr_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__lpflow_clkbufkapwr_16'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__lpflow_clkbufkapwr_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__lpflow_clkbufkapwr_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__lpflow_clkbufkapwr_8'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__lpflow_clkinvkapwr_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__lpflow_clkinvkapwr_16'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__lpflow_clkinvkapwr_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__lpflow_clkinvkapwr_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__lpflow_clkinvkapwr_8'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__lpflow_decapkapwr_12'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__lpflow_decapkapwr_3'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__lpflow_decapkapwr_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__lpflow_decapkapwr_6'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__lpflow_decapkapwr_8'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__lpflow_inputiso0n_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__lpflow_inputiso0p_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__lpflow_inputiso1n_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__lpflow_inputiso1p_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__lpflow_inputisolatch_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__lpflow_isobufsrc_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__lpflow_isobufsrc_16'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__lpflow_isobufsrc_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__lpflow_isobufsrc_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__lpflow_isobufsrc_8'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__lpflow_isobufsrckapwr_16'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__lpflow_lsbuf_lh_hl_isowell_tap_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__lpflow_lsbuf_lh_hl_isowell_tap_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__lpflow_lsbuf_lh_hl_isowell_tap_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__lpflow_lsbuf_lh_isowell_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__lpflow_lsbuf_lh_isowell_tap_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__lpflow_lsbuf_lh_isowell_tap_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__lpflow_lsbuf_lh_isowell_tap_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__macro_sparecell'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__maj3_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__maj3_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__maj3_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__mux2_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__mux2_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__mux2_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__mux2_8'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__mux2i_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__mux2i_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__mux2i_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__mux4_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__mux4_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__mux4_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nand2_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nand2_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nand2_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nand2_8'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nand2b_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nand2b_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nand2b_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nand3_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nand3_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nand3_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nand3b_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nand3b_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nand3b_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nand4_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nand4_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nand4_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nand4b_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nand4b_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nand4b_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nand4bb_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nand4bb_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nand4bb_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nor2_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nor2_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nor2_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nor2_8'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nor2b_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nor2b_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nor2b_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nor3_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nor3_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nor3_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nor3b_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nor3b_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nor3b_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nor4_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nor4_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nor4_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nor4b_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nor4b_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nor4b_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nor4bb_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nor4bb_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nor4bb_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o2111a_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o2111a_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o2111a_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o2111ai_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o2111ai_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o2111ai_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o211a_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o211a_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o211a_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o211ai_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o211ai_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o211ai_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o21a_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o21a_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o21a_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o21ai_0'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o21ai_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o21ai_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o21ai_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o21ba_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o21ba_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o21ba_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o21bai_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o21bai_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o21bai_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o221a_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o221a_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o221a_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o221ai_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o221ai_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o221ai_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o22a_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o22a_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o22a_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o22ai_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o22ai_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o22ai_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o2bb2a_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o2bb2a_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o2bb2a_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o2bb2ai_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o2bb2ai_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o2bb2ai_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o311a_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o311a_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o311a_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o311ai_0'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o311ai_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o311ai_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o311ai_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o31a_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o31a_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o31a_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o31ai_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o31ai_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o31ai_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o32a_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o32a_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o32a_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o32ai_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o32ai_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o32ai_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o41a_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o41a_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o41a_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o41ai_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o41ai_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o41ai_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__or2_0'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__or2_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__or2_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__or2_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__or2b_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__or2b_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__or2b_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__or3_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__or3_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__or3_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__or3b_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__or3b_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__or3b_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__or4_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__or4_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__or4_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__or4b_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__or4b_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__or4b_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__or4bb_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__or4bb_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__or4bb_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__probe_p_8'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__probec_p_8'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__sdfbbn_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__sdfbbn_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__sdfbbp_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__sdfrbp_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__sdfrbp_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__sdfrtn_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__sdfrtp_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__sdfrtp_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__sdfrtp_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__sdfsbp_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__sdfsbp_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__sdfstp_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__sdfstp_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__sdfstp_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__sdfxbp_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__sdfxbp_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__sdfxtp_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__sdfxtp_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__sdfxtp_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__sdlclkp_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__sdlclkp_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__sdlclkp_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__sedfxbp_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__sedfxbp_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__sedfxtp_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__sedfxtp_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__sedfxtp_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__tap_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__tap_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__tapvgnd2_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__tapvgnd_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__tapvpwrvgnd_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__xnor2_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__xnor2_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__xnor2_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__xnor3_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__xnor3_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__xnor3_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__xor2_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__xor2_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__xor2_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__xor3_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__xor3_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__xor3_4'.
+Successfully finished Verilog frontend.
+
+2. Executing Verilog-2005 frontend: /home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/uart.sv
+Parsing SystemVerilog input from `/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/uart.sv' to AST representation.
+Storing AST representation for module `$abstract\uart_rx'.
+Storing AST representation for module `$abstract\uart_tx'.
+Successfully finished Verilog frontend.
+
+3. Executing Verilog-2005 frontend: /home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/ema_filter.sv
+Parsing SystemVerilog input from `/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/ema_filter.sv' to AST representation.
+Storing AST representation for module `$abstract\ema_filter'.
+Successfully finished Verilog frontend.
+
+4. Executing Verilog-2005 frontend: /home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/alarm_engine.sv
+Parsing SystemVerilog input from `/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/alarm_engine.sv' to AST representation.
+Storing AST representation for module `$abstract\alarm_engine'.
+Successfully finished Verilog frontend.
+
+5. Executing Verilog-2005 frontend: /home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/i2c_master.sv
+Parsing SystemVerilog input from `/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/i2c_master.sv' to AST representation.
+Storing AST representation for module `$abstract\i2c_master'.
+Successfully finished Verilog frontend.
+
+6. Executing Verilog-2005 frontend: /home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/cold_chain_monitor.sv
+Parsing SystemVerilog input from `/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/cold_chain_monitor.sv' to AST representation.
+Storing AST representation for module `$abstract\cold_chain_monitor'.
+Successfully finished Verilog frontend.
+
+7. Executing HIERARCHY pass (managing design hierarchy).
+
+8. Executing AST frontend in derive mode using pre-parsed AST for module `\cold_chain_monitor'.
+Generating RTLIL representation for module `\cold_chain_monitor'.
+
+8.1. Analyzing design hierarchy..
+Top module:  \cold_chain_monitor
+
+8.2. Executing AST frontend in derive mode using pre-parsed AST for module `\alarm_engine'.
+Generating RTLIL representation for module `\alarm_engine'.
+Parameter \SHIFT = 3
+
+8.3. Executing AST frontend in derive mode using pre-parsed AST for module `\ema_filter'.
+Parameter \SHIFT = 3
+Generating RTLIL representation for module `$paramod\ema_filter\SHIFT=s32'00000000000000000000000000000011'.
+Parameter \CLK_HZ = 50000000
+Parameter \SCL_HZ = 100000
+
+8.4. Executing AST frontend in derive mode using pre-parsed AST for module `\i2c_master'.
+Parameter \CLK_HZ = 50000000
+Parameter \SCL_HZ = 100000
+Generating RTLIL representation for module `$paramod$4f6c0848ffd60b8bc9930340053bca30b5dd2a34\i2c_master'.
+Parameter \CLK_HZ = 50000000
+Parameter \BAUD = 115200
+
+8.5. Executing AST frontend in derive mode using pre-parsed AST for module `\uart_tx'.
+Parameter \CLK_HZ = 50000000
+Parameter \BAUD = 115200
+Generating RTLIL representation for module `$paramod$7ad91cb4a00e7f80cf930fd17c51f82b06b63f61\uart_tx'.
+Parameter \CLK_HZ = 50000000
+Parameter \BAUD = 115200
+
+8.6. Executing AST frontend in derive mode using pre-parsed AST for module `\uart_rx'.
+Parameter \CLK_HZ = 50000000
+Parameter \BAUD = 115200
+Generating RTLIL representation for module `$paramod$7ad91cb4a00e7f80cf930fd17c51f82b06b63f61\uart_rx'.
+
+8.7. Analyzing design hierarchy..
+Top module:  \cold_chain_monitor
+Used module:     \alarm_engine
+Used module:     $paramod\ema_filter\SHIFT=s32'00000000000000000000000000000011
+Used module:     $paramod$4f6c0848ffd60b8bc9930340053bca30b5dd2a34\i2c_master
+Used module:     $paramod$7ad91cb4a00e7f80cf930fd17c51f82b06b63f61\uart_tx
+Used module:     $paramod$7ad91cb4a00e7f80cf930fd17c51f82b06b63f61\uart_rx
+
+8.8. Analyzing design hierarchy..
+Top module:  \cold_chain_monitor
+Used module:     \alarm_engine
+Used module:     $paramod\ema_filter\SHIFT=s32'00000000000000000000000000000011
+Used module:     $paramod$4f6c0848ffd60b8bc9930340053bca30b5dd2a34\i2c_master
+Used module:     $paramod$7ad91cb4a00e7f80cf930fd17c51f82b06b63f61\uart_tx
+Used module:     $paramod$7ad91cb4a00e7f80cf930fd17c51f82b06b63f61\uart_rx
+Removing unused module `$abstract\cold_chain_monitor'.
+Removing unused module `$abstract\i2c_master'.
+Removing unused module `$abstract\alarm_engine'.
+Removing unused module `$abstract\ema_filter'.
+Removing unused module `$abstract\uart_tx'.
+Removing unused module `$abstract\uart_rx'.
+Removed 6 unused modules.
+Renaming module cold_chain_monitor to cold_chain_monitor.
+
+9. Executing PROC pass (convert processes to netlists).
+
+9.1. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Cleaned up 0 empty switches.
+
+9.2. Executing PROC_RMDEAD pass (remove dead branches from decision trees).
+Marked 7 switch rules as full_case in process $proc$/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/cold_chain_monitor.sv:314$134 in module cold_chain_monitor.
+Marked 3 switch rules as full_case in process $proc$/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/cold_chain_monitor.sv:289$124 in module cold_chain_monitor.
+Marked 8 switch rules as full_case in process $proc$/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/cold_chain_monitor.sv:204$60 in module cold_chain_monitor.
+Removed 1 dead cases from process $proc$/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/cold_chain_monitor.sv:172$34 in module cold_chain_monitor.
+Marked 6 switch rules as full_case in process $proc$/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/cold_chain_monitor.sv:172$34 in module cold_chain_monitor.
+Marked 4 switch rules as full_case in process $proc$/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/cold_chain_monitor.sv:130$29 in module cold_chain_monitor.
+Marked 4 switch rules as full_case in process $proc$/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/uart.sv:112$275 in module $paramod$7ad91cb4a00e7f80cf930fd17c51f82b06b63f61\uart_tx.
+Marked 10 switch rules as full_case in process $proc$/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/i2c_master.sv:92$255 in module $paramod$4f6c0848ffd60b8bc9930340053bca30b5dd2a34\i2c_master.
+Marked 1 switch rules as full_case in process $proc$/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/i2c_master.sv:74$243 in module $paramod$4f6c0848ffd60b8bc9930340053bca30b5dd2a34\i2c_master.
+Marked 1 switch rules as full_case in process $proc$/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/i2c_master.sv:63$238 in module $paramod$4f6c0848ffd60b8bc9930340053bca30b5dd2a34\i2c_master.
+Marked 3 switch rules as full_case in process $proc$/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/ema_filter.sv:44$231 in module $paramod\ema_filter\SHIFT=s32'00000000000000000000000000000011.
+Marked 7 switch rules as full_case in process $proc$/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/alarm_engine.sv:73$210 in module alarm_engine.
+Marked 7 switch rules as full_case in process $proc$/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/alarm_engine.sv:38$197 in module alarm_engine.
+Marked 7 switch rules as full_case in process $proc$/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/uart.sv:33$281 in module $paramod$7ad91cb4a00e7f80cf930fd17c51f82b06b63f61\uart_rx.
+Removed a total of 1 dead cases.
+
+9.3. Executing PROC_PRUNE pass (remove redundant assignments in processes).
+Removed 10 redundant assignments.
+Promoted 24 assignments to connections.
+
+9.4. Executing PROC_INIT pass (extract init attributes).
+
+9.5. Executing PROC_ARST pass (detect async resets in processes).
+Found async reset \rst_n in `\cold_chain_monitor.$proc$/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/cold_chain_monitor.sv:314$134'.
+Found async reset \rst_n in `\cold_chain_monitor.$proc$/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/cold_chain_monitor.sv:289$124'.
+Found async reset \rst_n in `\cold_chain_monitor.$proc$/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/cold_chain_monitor.sv:204$60'.
+Found async reset \rst_n in `\cold_chain_monitor.$proc$/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/cold_chain_monitor.sv:172$34'.
+Found async reset \rst_n in `\cold_chain_monitor.$proc$/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/cold_chain_monitor.sv:130$29'.
+Found async reset \rst_n in `$paramod$7ad91cb4a00e7f80cf930fd17c51f82b06b63f61\uart_tx.$proc$/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/uart.sv:112$275'.
+Found async reset \rst_n in `$paramod$4f6c0848ffd60b8bc9930340053bca30b5dd2a34\i2c_master.$proc$/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/i2c_master.sv:92$255'.
+Found async reset \rst_n in `$paramod\ema_filter\SHIFT=s32'00000000000000000000000000000011.$proc$/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/ema_filter.sv:44$231'.
+Found async reset \rst_n in `\alarm_engine.$proc$/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/alarm_engine.sv:73$210'.
+Found async reset \rst_n in `\alarm_engine.$proc$/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/alarm_engine.sv:38$197'.
+Found async reset \rst_n in `$paramod$7ad91cb4a00e7f80cf930fd17c51f82b06b63f61\uart_rx.$proc$/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/uart.sv:33$281'.
+
+9.6. Executing PROC_ROM pass (convert switches to ROMs).
+Converted 0 switches.
+<suppressed ~92 debug messages>
+
+9.7. Executing PROC_MUX pass (convert decision trees to multiplexers).
+Creating decoders for process `\cold_chain_monitor.$proc$/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/cold_chain_monitor.sv:312$188'.
+Creating decoders for process `\cold_chain_monitor.$proc$/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/cold_chain_monitor.sv:314$134'.
+     1/44: $3\encode_temp$func$/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/cold_chain_monitor.sv:406$8.q[15:0]$167
+     2/44: $3\encode_temp$func$/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/cold_chain_monitor.sv:406$8.$result[31:0]$166
+     3/44: $3\encode_temp$func$/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/cold_chain_monitor.sv:405$7.q[15:0]$165
+     4/44: $3\encode_temp$func$/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/cold_chain_monitor.sv:405$7.$result[31:0]$164
+     5/44: $3\encode_temp$func$/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/cold_chain_monitor.sv:397$6.q[15:0]$163
+     6/44: $3\encode_temp$func$/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/cold_chain_monitor.sv:397$6.$result[31:0]$162
+     7/44: $3\encode_temp$func$/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/cold_chain_monitor.sv:381$5.q[15:0]$161
+     8/44: $3\encode_temp$func$/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/cold_chain_monitor.sv:381$5.$result[31:0]$160
+     9/44: $2\encode_temp$func$/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/cold_chain_monitor.sv:406$8.q[15:0]$159
+    10/44: $2\encode_temp$func$/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/cold_chain_monitor.sv:406$8.$result[31:0]$158
+    11/44: $2\encode_temp$func$/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/cold_chain_monitor.sv:405$7.q[15:0]$157
+    12/44: $2\encode_temp$func$/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/cold_chain_monitor.sv:405$7.$result[31:0]$156
+    13/44: $2\encode_temp$func$/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/cold_chain_monitor.sv:397$6.q[15:0]$155
+    14/44: $2\encode_temp$func$/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/cold_chain_monitor.sv:397$6.$result[31:0]$154
+    15/44: $2\encode_temp$func$/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/cold_chain_monitor.sv:381$5.q[15:0]$153
+    16/44: $2\encode_temp$func$/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/cold_chain_monitor.sv:381$5.$result[31:0]$152
+    17/44: $1\encode_temp$func$/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/cold_chain_monitor.sv:406$8.q[15:0]$151
+    18/44: $1\encode_temp$func$/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/cold_chain_monitor.sv:406$8.$result[31:0]$150
+    19/44: $1\encode_temp$func$/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/cold_chain_monitor.sv:405$7.q[15:0]$149
+    20/44: $1\encode_temp$func$/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/cold_chain_monitor.sv:405$7.$result[31:0]$148
+    21/44: $1\encode_temp$func$/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/cold_chain_monitor.sv:397$6.q[15:0]$147
+    22/44: $1\encode_temp$func$/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/cold_chain_monitor.sv:397$6.$result[31:0]$146
+    23/44: $1\encode_temp$func$/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/cold_chain_monitor.sv:381$5.q[15:0]$145
+    24/44: $1\encode_temp$func$/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/cold_chain_monitor.sv:381$5.$result[31:0]$144
+    25/44: $0\i2c_start[0:0]
+    26/44: $0\raw_q_r[15:0]
+    27/44: $0\qstate[2:0]
+    28/44: $0\i2c_timeout[7:0]
+    29/44: $0\i2c_retry[7:0]
+    30/44: $0\i2c_addr[6:0]
+    31/44: $0\max_q[15:0]
+    32/44: $0\min_q[15:0]
+    33/44: $0\have_stats[0:0]
+    34/44: $0\f_range[0:0]
+    35/44: $0\f_timeout[0:0]
+    36/44: $0\f_nack[0:0]
+    37/44: $0\f_filter_init[0:0]
+    38/44: $0\f_sample_valid[0:0]
+    39/44: $0\r_error_cnt[31:0]
+    40/44: $0\r_sample_cnt[31:0]
+    41/44: $0\r_temp_max[31:0]
+    42/44: $0\r_temp_min[31:0]
+    43/44: $0\r_temp_filtered[31:0]
+    44/44: $0\r_temp_raw[31:0]
+Creating decoders for process `\cold_chain_monitor.$proc$/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/cold_chain_monitor.sv:289$124'.
+     1/2: $0\ms_div[15:0]
+     2/2: $0\ms_cnt[31:0]
+Creating decoders for process `\cold_chain_monitor.$proc$/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/cold_chain_monitor.sv:204$60'.
+     1/43: $6\sat16$func$/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/cold_chain_monitor.sv:225$3.q[15:0]$112
+     2/43: $5\sat16$func$/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/cold_chain_monitor.sv:225$3.q[15:0]$110
+     3/43: $6\sat16$func$/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/cold_chain_monitor.sv:224$2.q[15:0]$108
+     4/43: $5\sat16$func$/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/cold_chain_monitor.sv:224$2.q[15:0]$106
+     5/43: $4\sat16$func$/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/cold_chain_monitor.sv:225$3.q[15:0]$101
+     6/43: $4\sat16$func$/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/cold_chain_monitor.sv:225$3.sv[31:0]$100
+     7/43: $4\sat16$func$/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/cold_chain_monitor.sv:225$3.v[31:0]$99
+     8/43: $4\sat16$func$/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/cold_chain_monitor.sv:225$3.$result[31:0]$98
+     9/43: $4\sat16$func$/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/cold_chain_monitor.sv:224$2.q[15:0]$97
+    10/43: $4\sat16$func$/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/cold_chain_monitor.sv:224$2.sv[31:0]$96
+    11/43: $4\sat16$func$/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/cold_chain_monitor.sv:224$2.v[31:0]$95
+    12/43: $4\sat16$func$/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/cold_chain_monitor.sv:224$2.$result[31:0]$94
+    13/43: $3\sat16$func$/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/cold_chain_monitor.sv:225$3.q[15:0]$93
+    14/43: $3\sat16$func$/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/cold_chain_monitor.sv:225$3.sv[31:0]$92
+    15/43: $3\sat16$func$/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/cold_chain_monitor.sv:225$3.v[31:0]$91
+    16/43: $3\sat16$func$/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/cold_chain_monitor.sv:225$3.$result[31:0]$90
+    17/43: $3\sat16$func$/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/cold_chain_monitor.sv:224$2.q[15:0]$89
+    18/43: $3\sat16$func$/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/cold_chain_monitor.sv:224$2.sv[31:0]$88
+    19/43: $3\sat16$func$/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/cold_chain_monitor.sv:224$2.v[31:0]$87
+    20/43: $3\sat16$func$/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/cold_chain_monitor.sv:224$2.$result[31:0]$86
+    21/43: $2\sat16$func$/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/cold_chain_monitor.sv:225$3.q[15:0]$85
+    22/43: $2\sat16$func$/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/cold_chain_monitor.sv:225$3.sv[31:0]$84
+    23/43: $2\sat16$func$/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/cold_chain_monitor.sv:225$3.v[31:0]$83
+    24/43: $2\sat16$func$/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/cold_chain_monitor.sv:225$3.$result[31:0]$82
+    25/43: $2\sat16$func$/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/cold_chain_monitor.sv:224$2.q[15:0]$81
+    26/43: $2\sat16$func$/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/cold_chain_monitor.sv:224$2.sv[31:0]$80
+    27/43: $2\sat16$func$/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/cold_chain_monitor.sv:224$2.v[31:0]$79
+    28/43: $2\sat16$func$/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/cold_chain_monitor.sv:224$2.$result[31:0]$78
+    29/43: $1\sat16$func$/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/cold_chain_monitor.sv:225$3.q[15:0]$77
+    30/43: $1\sat16$func$/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/cold_chain_monitor.sv:225$3.sv[31:0]$76
+    31/43: $1\sat16$func$/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/cold_chain_monitor.sv:225$3.v[31:0]$75
+    32/43: $1\sat16$func$/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/cold_chain_monitor.sv:225$3.$result[31:0]$74
+    33/43: $1\sat16$func$/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/cold_chain_monitor.sv:224$2.q[15:0]$73
+    34/43: $1\sat16$func$/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/cold_chain_monitor.sv:224$2.sv[31:0]$72
+    35/43: $1\sat16$func$/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/cold_chain_monitor.sv:224$2.v[31:0]$71
+    36/43: $1\sat16$func$/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/cold_chain_monitor.sv:224$2.$result[31:0]$70
+    37/43: $0\r_scratch[31:0]
+    38/43: $0\r_alarm_cfg[31:0]
+    39/43: $0\r_alarm_high_warn[31:0]
+    40/43: $0\r_alarm_low_warn[31:0]
+    41/43: $0\r_i2c_cfg[31:0]
+    42/43: $0\r_sample_period[31:0]
+    43/43: $0\r_ctrl[31:0]
+Creating decoders for process `\cold_chain_monitor.$proc$/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/cold_chain_monitor.sv:172$34'.
+     1/13: $5\read_reg$func$/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/cold_chain_monitor.sv:179$1.$result[31:0]$46
+     2/13: $4\read_reg$func$/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/cold_chain_monitor.sv:179$1.$result[31:0]$45
+     3/13: $3\read_reg$func$/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/cold_chain_monitor.sv:179$1.$result[31:0]$42
+     4/13: $3\read_reg$func$/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/cold_chain_monitor.sv:179$1.addr[8:0]$43
+     5/13: $2\read_reg$func$/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/cold_chain_monitor.sv:179$1.addr[8:0]$41
+     6/13: $2\read_reg$func$/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/cold_chain_monitor.sv:179$1.$result[31:0]$40
+     7/13: $1\read_reg$func$/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/cold_chain_monitor.sv:179$1.addr[8:0]$39
+     8/13: $1\read_reg$func$/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/cold_chain_monitor.sv:179$1.$result[31:0]$38
+     9/13: $0\tx_start[0:0]
+    10/13: $0\resp_st[1:0]
+    11/13: $0\resp_idx[2:0]
+    12/13: $0\resp_val[31:0]
+    13/13: $0\tx_data[7:0]
+Creating decoders for process `\cold_chain_monitor.$proc$/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/cold_chain_monitor.sv:130$29'.
+     1/10: $0\br_data[23:0] [23:16]
+     2/10: $0\br_data[23:0] [15:8]
+     3/10: $0\br_data[23:0] [7:0]
+     4/10: $0\wr_en[0:0]
+     5/10: $0\rd_addr[8:0]
+     6/10: $0\wr_data[31:0]
+     7/10: $0\wr_addr[8:0]
+     8/10: $0\rd_req[0:0]
+     9/10: $0\br_addr[8:0]
+    10/10: $0\br_state[2:0]
+Creating decoders for process `$paramod$7ad91cb4a00e7f80cf930fd17c51f82b06b63f61\uart_tx.$proc$/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/uart.sv:112$275'.
+     1/6: $0\bitidx[3:0]
+     2/6: $0\cnt[15:0]
+     3/6: $0\shreg[9:0]
+     4/6: $0\state[0:0]
+     5/6: $0\busy[0:0]
+     6/6: $0\tx[0:0]
+Creating decoders for process `$paramod$4f6c0848ffd60b8bc9930340053bca30b5dd2a34\i2c_master.$proc$/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/i2c_master.sv:92$255'.
+     1/18: $0\t[15:0]
+     2/18: $0\done[0:0]
+     3/18: $0\err_timeout_r[0:0]
+     4/18: $0\err_nack_r[0:0]
+     5/18: $0\rx_bit[0:0]
+     6/18: $0\ack_bit[0:0]
+     7/18: $0\wd[15:0]
+     8/18: $0\attempt[7:0]
+     9/18: $0\temp_lo[7:0]
+    10/18: $0\temp_hi[7:0]
+    11/18: $0\shreg[7:0]
+    12/18: $0\byte_step[2:0]
+    13/18: $0\bit_idx[3:0]
+    14/18: $0\state[3:0]
+    15/18: $0\temp_word[15:0]
+    16/18: $0\err_timeout[0:0]
+    17/18: $0\err_nack[0:0]
+    18/18: $0\busy[0:0]
+Creating decoders for process `$paramod$4f6c0848ffd60b8bc9930340053bca30b5dd2a34\i2c_master.$proc$/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/i2c_master.sv:74$243'.
+     1/1: $1\sda_oe_r[0:0]
+Creating decoders for process `$paramod$4f6c0848ffd60b8bc9930340053bca30b5dd2a34\i2c_master.$proc$/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/i2c_master.sv:63$238'.
+     1/1: $1\scl_oe_r[0:0]
+Creating decoders for process `$paramod\ema_filter\SHIFT=s32'00000000000000000000000000000011.$proc$/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/ema_filter.sv:44$231'.
+     1/3: $0\acc[18:0]
+     2/3: $0\primed[0:0]
+     3/3: $0\y[15:0]
+Creating decoders for process `\alarm_engine.$proc$/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/alarm_engine.sv:73$210'.
+     1/3: $0\cnt_lo[7:0]
+     2/3: $0\latch_lo[0:0]
+     3/3: $0\active_lo[0:0]
+Creating decoders for process `\alarm_engine.$proc$/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/alarm_engine.sv:38$197'.
+     1/3: $0\cnt_hi[7:0]
+     2/3: $0\latch_hi[0:0]
+     3/3: $0\active_hi[0:0]
+Creating decoders for process `$paramod$7ad91cb4a00e7f80cf930fd17c51f82b06b63f61\uart_rx.$proc$/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/uart.sv:33$281'.
+     1/8: $0\valid[0:0]
+     2/8: $0\rx_prev[0:0]
+     3/8: $0\rx_sync[0:0]
+     4/8: $0\bitidx[3:0]
+     5/8: $0\cnt[15:0]
+     6/8: $0\shreg[7:0]
+     7/8: $0\state[1:0]
+     8/8: $0\data[7:0]
+
+9.8. Executing PROC_DLATCH pass (convert process syncs to latches).
+No latch inferred for signal `\cold_chain_monitor.\decode_temp$func$/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/cold_chain_monitor.sv:312$4.$result' from process `\cold_chain_monitor.$proc$/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/cold_chain_monitor.sv:312$188'.
+No latch inferred for signal `\cold_chain_monitor.\decode_temp$func$/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/cold_chain_monitor.sv:312$9.$result' from process `\cold_chain_monitor.$proc$/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/cold_chain_monitor.sv:312$188'.
+No latch inferred for signal `\cold_chain_monitor.\decode_temp$func$/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/cold_chain_monitor.sv:312$9.word' from process `\cold_chain_monitor.$proc$/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/cold_chain_monitor.sv:312$188'.
+No latch inferred for signal `\cold_chain_monitor.\decode_temp$func$/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/cold_chain_monitor.sv:312$9.raw12' from process `\cold_chain_monitor.$proc$/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/cold_chain_monitor.sv:312$188'.
+No latch inferred for signal `$paramod$4f6c0848ffd60b8bc9930340053bca30b5dd2a34\i2c_master.\sda_oe_r' from process `$paramod$4f6c0848ffd60b8bc9930340053bca30b5dd2a34\i2c_master.$proc$/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/i2c_master.sv:74$243'.
+No latch inferred for signal `$paramod$4f6c0848ffd60b8bc9930340053bca30b5dd2a34\i2c_master.\scl_oe_r' from process `$paramod$4f6c0848ffd60b8bc9930340053bca30b5dd2a34\i2c_master.$proc$/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/i2c_master.sv:63$238'.
+
+9.9. Executing PROC_DFF pass (convert process syncs to FFs).
+Creating register for signal `\cold_chain_monitor.\r_temp_raw' using process `\cold_chain_monitor.$proc$/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/cold_chain_monitor.sv:314$134'.
+  created $adff cell `$procdff$1771' with positive edge clock and positive level reset.
+Creating register for signal `\cold_chain_monitor.\r_temp_filtered' using process `\cold_chain_monitor.$proc$/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/cold_chain_monitor.sv:314$134'.
+  created $adff cell `$procdff$1776' with positive edge clock and positive level reset.
+Creating register for signal `\cold_chain_monitor.\r_temp_min' using process `\cold_chain_monitor.$proc$/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/cold_chain_monitor.sv:314$134'.
+  created $adff cell `$procdff$1781' with positive edge clock and positive level reset.
+Creating register for signal `\cold_chain_monitor.\r_temp_max' using process `\cold_chain_monitor.$proc$/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/cold_chain_monitor.sv:314$134'.
+  created $adff cell `$procdff$1786' with positive edge clock and positive level reset.
+Creating register for signal `\cold_chain_monitor.\r_sample_cnt' using process `\cold_chain_monitor.$proc$/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/cold_chain_monitor.sv:314$134'.
+  created $adff cell `$procdff$1791' with positive edge clock and positive level reset.
+Creating register for signal `\cold_chain_monitor.\r_error_cnt' using process `\cold_chain_monitor.$proc$/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/cold_chain_monitor.sv:314$134'.
+  created $adff cell `$procdff$1796' with positive edge clock and positive level reset.
+Creating register for signal `\cold_chain_monitor.\f_sample_valid' using process `\cold_chain_monitor.$proc$/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/cold_chain_monitor.sv:314$134'.
+  created $adff cell `$procdff$1801' with positive edge clock and positive level reset.
+Creating register for signal `\cold_chain_monitor.\f_filter_init' using process `\cold_chain_monitor.$proc$/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/cold_chain_monitor.sv:314$134'.
+  created $adff cell `$procdff$1806' with positive edge clock and positive level reset.
+Creating register for signal `\cold_chain_monitor.\f_nack' using process `\cold_chain_monitor.$proc$/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/cold_chain_monitor.sv:314$134'.
+  created $adff cell `$procdff$1811' with positive edge clock and positive level reset.
+Creating register for signal `\cold_chain_monitor.\f_timeout' using process `\cold_chain_monitor.$proc$/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/cold_chain_monitor.sv:314$134'.
+  created $adff cell `$procdff$1816' with positive edge clock and positive level reset.
+Creating register for signal `\cold_chain_monitor.\f_range' using process `\cold_chain_monitor.$proc$/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/cold_chain_monitor.sv:314$134'.
+  created $adff cell `$procdff$1821' with positive edge clock and positive level reset.
+Creating register for signal `\cold_chain_monitor.\have_stats' using process `\cold_chain_monitor.$proc$/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/cold_chain_monitor.sv:314$134'.
+  created $adff cell `$procdff$1826' with positive edge clock and positive level reset.
+Creating register for signal `\cold_chain_monitor.\min_q' using process `\cold_chain_monitor.$proc$/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/cold_chain_monitor.sv:314$134'.
+  created $adff cell `$procdff$1831' with positive edge clock and positive level reset.
+Creating register for signal `\cold_chain_monitor.\max_q' using process `\cold_chain_monitor.$proc$/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/cold_chain_monitor.sv:314$134'.
+  created $adff cell `$procdff$1836' with positive edge clock and positive level reset.
+Creating register for signal `\cold_chain_monitor.\i2c_start' using process `\cold_chain_monitor.$proc$/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/cold_chain_monitor.sv:314$134'.
+  created $adff cell `$procdff$1841' with positive edge clock and positive level reset.
+Creating register for signal `\cold_chain_monitor.\i2c_addr' using process `\cold_chain_monitor.$proc$/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/cold_chain_monitor.sv:314$134'.
+  created $dff cell `$procdff$1848' with positive edge clock.
+Creating register for signal `\cold_chain_monitor.\i2c_retry' using process `\cold_chain_monitor.$proc$/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/cold_chain_monitor.sv:314$134'.
+  created $dff cell `$procdff$1855' with positive edge clock.
+Creating register for signal `\cold_chain_monitor.\i2c_timeout' using process `\cold_chain_monitor.$proc$/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/cold_chain_monitor.sv:314$134'.
+  created $dff cell `$procdff$1862' with positive edge clock.
+Creating register for signal `\cold_chain_monitor.\qstate' using process `\cold_chain_monitor.$proc$/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/cold_chain_monitor.sv:314$134'.
+  created $adff cell `$procdff$1867' with positive edge clock and positive level reset.
+Creating register for signal `\cold_chain_monitor.\raw_q_r' using process `\cold_chain_monitor.$proc$/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/cold_chain_monitor.sv:314$134'.
+  created $adff cell `$procdff$1872' with positive edge clock and positive level reset.
+Creating register for signal `\cold_chain_monitor.\encode_temp$func$/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/cold_chain_monitor.sv:381$5.$result' using process `\cold_chain_monitor.$proc$/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/cold_chain_monitor.sv:314$134'.
+  created $adff cell `$procdff$1877' with positive edge clock and positive level reset.
+Creating register for signal `\cold_chain_monitor.\encode_temp$func$/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/cold_chain_monitor.sv:381$5.q' using process `\cold_chain_monitor.$proc$/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/cold_chain_monitor.sv:314$134'.
+  created $adff cell `$procdff$1882' with positive edge clock and positive level reset.
+Creating register for signal `\cold_chain_monitor.\encode_temp$func$/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/cold_chain_monitor.sv:397$6.$result' using process `\cold_chain_monitor.$proc$/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/cold_chain_monitor.sv:314$134'.
+  created $adff cell `$procdff$1887' with positive edge clock and positive level reset.
+Creating register for signal `\cold_chain_monitor.\encode_temp$func$/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/cold_chain_monitor.sv:397$6.q' using process `\cold_chain_monitor.$proc$/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/cold_chain_monitor.sv:314$134'.
+  created $adff cell `$procdff$1892' with positive edge clock and positive level reset.
+Creating register for signal `\cold_chain_monitor.\encode_temp$func$/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/cold_chain_monitor.sv:405$7.$result' using process `\cold_chain_monitor.$proc$/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/cold_chain_monitor.sv:314$134'.
+  created $adff cell `$procdff$1897' with positive edge clock and positive level reset.
+Creating register for signal `\cold_chain_monitor.\encode_temp$func$/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/cold_chain_monitor.sv:405$7.q' using process `\cold_chain_monitor.$proc$/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/cold_chain_monitor.sv:314$134'.
+  created $adff cell `$procdff$1902' with positive edge clock and positive level reset.
+Creating register for signal `\cold_chain_monitor.\encode_temp$func$/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/cold_chain_monitor.sv:406$8.$result' using process `\cold_chain_monitor.$proc$/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/cold_chain_monitor.sv:314$134'.
+  created $adff cell `$procdff$1907' with positive edge clock and positive level reset.
+Creating register for signal `\cold_chain_monitor.\encode_temp$func$/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/cold_chain_monitor.sv:406$8.q' using process `\cold_chain_monitor.$proc$/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/cold_chain_monitor.sv:314$134'.
+  created $adff cell `$procdff$1912' with positive edge clock and positive level reset.
+Creating register for signal `\cold_chain_monitor.\ms_div' using process `\cold_chain_monitor.$proc$/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/cold_chain_monitor.sv:289$124'.
+  created $adff cell `$procdff$1917' with positive edge clock and positive level reset.
+Creating register for signal `\cold_chain_monitor.\ms_cnt' using process `\cold_chain_monitor.$proc$/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/cold_chain_monitor.sv:289$124'.
+  created $adff cell `$procdff$1922' with positive edge clock and positive level reset.
+Creating register for signal `\cold_chain_monitor.\r_ctrl' using process `\cold_chain_monitor.$proc$/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/cold_chain_monitor.sv:204$60'.
+  created $adff cell `$procdff$1927' with positive edge clock and positive level reset.
+Creating register for signal `\cold_chain_monitor.\r_sample_period' using process `\cold_chain_monitor.$proc$/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/cold_chain_monitor.sv:204$60'.
+  created $adff cell `$procdff$1932' with positive edge clock and positive level reset.
+Creating register for signal `\cold_chain_monitor.\r_i2c_cfg' using process `\cold_chain_monitor.$proc$/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/cold_chain_monitor.sv:204$60'.
+  created $adff cell `$procdff$1937' with positive edge clock and positive level reset.
+Creating register for signal `\cold_chain_monitor.\r_alarm_low_warn' using process `\cold_chain_monitor.$proc$/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/cold_chain_monitor.sv:204$60'.
+  created $adff cell `$procdff$1942' with positive edge clock and positive level reset.
+Creating register for signal `\cold_chain_monitor.\r_alarm_high_warn' using process `\cold_chain_monitor.$proc$/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/cold_chain_monitor.sv:204$60'.
+  created $adff cell `$procdff$1947' with positive edge clock and positive level reset.
+Creating register for signal `\cold_chain_monitor.\r_alarm_cfg' using process `\cold_chain_monitor.$proc$/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/cold_chain_monitor.sv:204$60'.
+  created $adff cell `$procdff$1952' with positive edge clock and positive level reset.
+Creating register for signal `\cold_chain_monitor.\r_scratch' using process `\cold_chain_monitor.$proc$/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/cold_chain_monitor.sv:204$60'.
+  created $adff cell `$procdff$1957' with positive edge clock and positive level reset.
+Creating register for signal `\cold_chain_monitor.\sat16$func$/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/cold_chain_monitor.sv:224$2.$result' using process `\cold_chain_monitor.$proc$/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/cold_chain_monitor.sv:204$60'.
+  created $adff cell `$procdff$1962' with positive edge clock and positive level reset.
+Creating register for signal `\cold_chain_monitor.\sat16$func$/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/cold_chain_monitor.sv:224$2.v' using process `\cold_chain_monitor.$proc$/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/cold_chain_monitor.sv:204$60'.
+  created $adff cell `$procdff$1967' with positive edge clock and positive level reset.
+Creating register for signal `\cold_chain_monitor.\sat16$func$/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/cold_chain_monitor.sv:224$2.sv' using process `\cold_chain_monitor.$proc$/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/cold_chain_monitor.sv:204$60'.
+  created $adff cell `$procdff$1972' with positive edge clock and positive level reset.
+Creating register for signal `\cold_chain_monitor.\sat16$func$/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/cold_chain_monitor.sv:224$2.q' using process `\cold_chain_monitor.$proc$/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/cold_chain_monitor.sv:204$60'.
+  created $adff cell `$procdff$1977' with positive edge clock and positive level reset.
+Creating register for signal `\cold_chain_monitor.\sat16$func$/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/cold_chain_monitor.sv:225$3.$result' using process `\cold_chain_monitor.$proc$/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/cold_chain_monitor.sv:204$60'.
+  created $adff cell `$procdff$1982' with positive edge clock and positive level reset.
+Creating register for signal `\cold_chain_monitor.\sat16$func$/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/cold_chain_monitor.sv:225$3.v' using process `\cold_chain_monitor.$proc$/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/cold_chain_monitor.sv:204$60'.
+  created $adff cell `$procdff$1987' with positive edge clock and positive level reset.
+Creating register for signal `\cold_chain_monitor.\sat16$func$/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/cold_chain_monitor.sv:225$3.sv' using process `\cold_chain_monitor.$proc$/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/cold_chain_monitor.sv:204$60'.
+  created $adff cell `$procdff$1992' with positive edge clock and positive level reset.
+Creating register for signal `\cold_chain_monitor.\sat16$func$/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/cold_chain_monitor.sv:225$3.q' using process `\cold_chain_monitor.$proc$/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/cold_chain_monitor.sv:204$60'.
+  created $adff cell `$procdff$1997' with positive edge clock and positive level reset.
+Creating register for signal `\cold_chain_monitor.\tx_data' using process `\cold_chain_monitor.$proc$/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/cold_chain_monitor.sv:172$34'.
+  created $dff cell `$procdff$2004' with positive edge clock.
+Creating register for signal `\cold_chain_monitor.\tx_start' using process `\cold_chain_monitor.$proc$/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/cold_chain_monitor.sv:172$34'.
+  created $adff cell `$procdff$2009' with positive edge clock and positive level reset.
+Creating register for signal `\cold_chain_monitor.\resp_val' using process `\cold_chain_monitor.$proc$/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/cold_chain_monitor.sv:172$34'.
+  created $adff cell `$procdff$2014' with positive edge clock and positive level reset.
+Creating register for signal `\cold_chain_monitor.\resp_idx' using process `\cold_chain_monitor.$proc$/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/cold_chain_monitor.sv:172$34'.
+  created $adff cell `$procdff$2019' with positive edge clock and positive level reset.
+Creating register for signal `\cold_chain_monitor.\resp_st' using process `\cold_chain_monitor.$proc$/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/cold_chain_monitor.sv:172$34'.
+  created $adff cell `$procdff$2024' with positive edge clock and positive level reset.
+Creating register for signal `\cold_chain_monitor.\read_reg$func$/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/cold_chain_monitor.sv:179$1.$result' using process `\cold_chain_monitor.$proc$/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/cold_chain_monitor.sv:172$34'.
+  created $adff cell `$procdff$2029' with positive edge clock and positive level reset.
+Creating register for signal `\cold_chain_monitor.\read_reg$func$/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/cold_chain_monitor.sv:179$1.addr' using process `\cold_chain_monitor.$proc$/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/cold_chain_monitor.sv:172$34'.
+  created $adff cell `$procdff$2034' with positive edge clock and positive level reset.
+Creating register for signal `\cold_chain_monitor.\br_state' using process `\cold_chain_monitor.$proc$/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/cold_chain_monitor.sv:130$29'.
+  created $adff cell `$procdff$2039' with positive edge clock and positive level reset.
+Creating register for signal `\cold_chain_monitor.\br_addr' using process `\cold_chain_monitor.$proc$/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/cold_chain_monitor.sv:130$29'.
+  created $adff cell `$procdff$2044' with positive edge clock and positive level reset.
+Creating register for signal `\cold_chain_monitor.\br_data' using process `\cold_chain_monitor.$proc$/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/cold_chain_monitor.sv:130$29'.
+  created $adff cell `$procdff$2049' with positive edge clock and positive level reset.
+Creating register for signal `\cold_chain_monitor.\wr_en' using process `\cold_chain_monitor.$proc$/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/cold_chain_monitor.sv:130$29'.
+  created $adff cell `$procdff$2054' with positive edge clock and positive level reset.
+Creating register for signal `\cold_chain_monitor.\wr_addr' using process `\cold_chain_monitor.$proc$/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/cold_chain_monitor.sv:130$29'.
+  created $adff cell `$procdff$2059' with positive edge clock and positive level reset.
+Creating register for signal `\cold_chain_monitor.\wr_data' using process `\cold_chain_monitor.$proc$/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/cold_chain_monitor.sv:130$29'.
+  created $adff cell `$procdff$2064' with positive edge clock and positive level reset.
+Creating register for signal `\cold_chain_monitor.\rd_req' using process `\cold_chain_monitor.$proc$/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/cold_chain_monitor.sv:130$29'.
+  created $adff cell `$procdff$2069' with positive edge clock and positive level reset.
+Creating register for signal `\cold_chain_monitor.\rd_addr' using process `\cold_chain_monitor.$proc$/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/cold_chain_monitor.sv:130$29'.
+  created $adff cell `$procdff$2074' with positive edge clock and positive level reset.
+Creating register for signal `$paramod$7ad91cb4a00e7f80cf930fd17c51f82b06b63f61\uart_tx.\tx' using process `$paramod$7ad91cb4a00e7f80cf930fd17c51f82b06b63f61\uart_tx.$proc$/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/uart.sv:112$275'.
+  created $adff cell `$procdff$2079' with positive edge clock and positive level reset.
+Creating register for signal `$paramod$7ad91cb4a00e7f80cf930fd17c51f82b06b63f61\uart_tx.\busy' using process `$paramod$7ad91cb4a00e7f80cf930fd17c51f82b06b63f61\uart_tx.$proc$/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/uart.sv:112$275'.
+  created $adff cell `$procdff$2084' with positive edge clock and positive level reset.
+Creating register for signal `$paramod$7ad91cb4a00e7f80cf930fd17c51f82b06b63f61\uart_tx.\state' using process `$paramod$7ad91cb4a00e7f80cf930fd17c51f82b06b63f61\uart_tx.$proc$/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/uart.sv:112$275'.
+  created $adff cell `$procdff$2089' with positive edge clock and positive level reset.
+Creating register for signal `$paramod$7ad91cb4a00e7f80cf930fd17c51f82b06b63f61\uart_tx.\shreg' using process `$paramod$7ad91cb4a00e7f80cf930fd17c51f82b06b63f61\uart_tx.$proc$/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/uart.sv:112$275'.
+  created $adff cell `$procdff$2094' with positive edge clock and positive level reset.
+Creating register for signal `$paramod$7ad91cb4a00e7f80cf930fd17c51f82b06b63f61\uart_tx.\cnt' using process `$paramod$7ad91cb4a00e7f80cf930fd17c51f82b06b63f61\uart_tx.$proc$/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/uart.sv:112$275'.
+  created $adff cell `$procdff$2099' with positive edge clock and positive level reset.
+Creating register for signal `$paramod$7ad91cb4a00e7f80cf930fd17c51f82b06b63f61\uart_tx.\bitidx' using process `$paramod$7ad91cb4a00e7f80cf930fd17c51f82b06b63f61\uart_tx.$proc$/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/uart.sv:112$275'.
+  created $adff cell `$procdff$2104' with positive edge clock and positive level reset.
+Creating register for signal `$paramod$4f6c0848ffd60b8bc9930340053bca30b5dd2a34\i2c_master.\busy' using process `$paramod$4f6c0848ffd60b8bc9930340053bca30b5dd2a34\i2c_master.$proc$/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/i2c_master.sv:92$255'.
+  created $adff cell `$procdff$2109' with positive edge clock and positive level reset.
+Creating register for signal `$paramod$4f6c0848ffd60b8bc9930340053bca30b5dd2a34\i2c_master.\done' using process `$paramod$4f6c0848ffd60b8bc9930340053bca30b5dd2a34\i2c_master.$proc$/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/i2c_master.sv:92$255'.
+  created $adff cell `$procdff$2114' with positive edge clock and positive level reset.
+Creating register for signal `$paramod$4f6c0848ffd60b8bc9930340053bca30b5dd2a34\i2c_master.\err_nack' using process `$paramod$4f6c0848ffd60b8bc9930340053bca30b5dd2a34\i2c_master.$proc$/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/i2c_master.sv:92$255'.
+  created $adff cell `$procdff$2119' with positive edge clock and positive level reset.
+Creating register for signal `$paramod$4f6c0848ffd60b8bc9930340053bca30b5dd2a34\i2c_master.\err_timeout' using process `$paramod$4f6c0848ffd60b8bc9930340053bca30b5dd2a34\i2c_master.$proc$/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/i2c_master.sv:92$255'.
+  created $adff cell `$procdff$2124' with positive edge clock and positive level reset.
+Creating register for signal `$paramod$4f6c0848ffd60b8bc9930340053bca30b5dd2a34\i2c_master.\temp_word' using process `$paramod$4f6c0848ffd60b8bc9930340053bca30b5dd2a34\i2c_master.$proc$/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/i2c_master.sv:92$255'.
+  created $adff cell `$procdff$2129' with positive edge clock and positive level reset.
+Creating register for signal `$paramod$4f6c0848ffd60b8bc9930340053bca30b5dd2a34\i2c_master.\state' using process `$paramod$4f6c0848ffd60b8bc9930340053bca30b5dd2a34\i2c_master.$proc$/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/i2c_master.sv:92$255'.
+  created $adff cell `$procdff$2134' with positive edge clock and positive level reset.
+Creating register for signal `$paramod$4f6c0848ffd60b8bc9930340053bca30b5dd2a34\i2c_master.\t' using process `$paramod$4f6c0848ffd60b8bc9930340053bca30b5dd2a34\i2c_master.$proc$/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/i2c_master.sv:92$255'.
+  created $adff cell `$procdff$2139' with positive edge clock and positive level reset.
+Creating register for signal `$paramod$4f6c0848ffd60b8bc9930340053bca30b5dd2a34\i2c_master.\bit_idx' using process `$paramod$4f6c0848ffd60b8bc9930340053bca30b5dd2a34\i2c_master.$proc$/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/i2c_master.sv:92$255'.
+  created $adff cell `$procdff$2144' with positive edge clock and positive level reset.
+Creating register for signal `$paramod$4f6c0848ffd60b8bc9930340053bca30b5dd2a34\i2c_master.\byte_step' using process `$paramod$4f6c0848ffd60b8bc9930340053bca30b5dd2a34\i2c_master.$proc$/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/i2c_master.sv:92$255'.
+  created $adff cell `$procdff$2149' with positive edge clock and positive level reset.
+Creating register for signal `$paramod$4f6c0848ffd60b8bc9930340053bca30b5dd2a34\i2c_master.\shreg' using process `$paramod$4f6c0848ffd60b8bc9930340053bca30b5dd2a34\i2c_master.$proc$/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/i2c_master.sv:92$255'.
+  created $adff cell `$procdff$2154' with positive edge clock and positive level reset.
+Creating register for signal `$paramod$4f6c0848ffd60b8bc9930340053bca30b5dd2a34\i2c_master.\temp_hi' using process `$paramod$4f6c0848ffd60b8bc9930340053bca30b5dd2a34\i2c_master.$proc$/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/i2c_master.sv:92$255'.
+  created $adff cell `$procdff$2159' with positive edge clock and positive level reset.
+Creating register for signal `$paramod$4f6c0848ffd60b8bc9930340053bca30b5dd2a34\i2c_master.\temp_lo' using process `$paramod$4f6c0848ffd60b8bc9930340053bca30b5dd2a34\i2c_master.$proc$/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/i2c_master.sv:92$255'.
+  created $adff cell `$procdff$2164' with positive edge clock and positive level reset.
+Creating register for signal `$paramod$4f6c0848ffd60b8bc9930340053bca30b5dd2a34\i2c_master.\attempt' using process `$paramod$4f6c0848ffd60b8bc9930340053bca30b5dd2a34\i2c_master.$proc$/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/i2c_master.sv:92$255'.
+  created $adff cell `$procdff$2169' with positive edge clock and positive level reset.
+Creating register for signal `$paramod$4f6c0848ffd60b8bc9930340053bca30b5dd2a34\i2c_master.\wd' using process `$paramod$4f6c0848ffd60b8bc9930340053bca30b5dd2a34\i2c_master.$proc$/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/i2c_master.sv:92$255'.
+  created $adff cell `$procdff$2174' with positive edge clock and positive level reset.
+Creating register for signal `$paramod$4f6c0848ffd60b8bc9930340053bca30b5dd2a34\i2c_master.\ack_bit' using process `$paramod$4f6c0848ffd60b8bc9930340053bca30b5dd2a34\i2c_master.$proc$/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/i2c_master.sv:92$255'.
+  created $adff cell `$procdff$2179' with positive edge clock and positive level reset.
+Creating register for signal `$paramod$4f6c0848ffd60b8bc9930340053bca30b5dd2a34\i2c_master.\rx_bit' using process `$paramod$4f6c0848ffd60b8bc9930340053bca30b5dd2a34\i2c_master.$proc$/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/i2c_master.sv:92$255'.
+  created $adff cell `$procdff$2184' with positive edge clock and positive level reset.
+Creating register for signal `$paramod$4f6c0848ffd60b8bc9930340053bca30b5dd2a34\i2c_master.\err_nack_r' using process `$paramod$4f6c0848ffd60b8bc9930340053bca30b5dd2a34\i2c_master.$proc$/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/i2c_master.sv:92$255'.
+  created $adff cell `$procdff$2189' with positive edge clock and positive level reset.
+Creating register for signal `$paramod$4f6c0848ffd60b8bc9930340053bca30b5dd2a34\i2c_master.\err_timeout_r' using process `$paramod$4f6c0848ffd60b8bc9930340053bca30b5dd2a34\i2c_master.$proc$/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/i2c_master.sv:92$255'.
+  created $adff cell `$procdff$2194' with positive edge clock and positive level reset.
+Creating register for signal `$paramod\ema_filter\SHIFT=s32'00000000000000000000000000000011.\y' using process `$paramod\ema_filter\SHIFT=s32'00000000000000000000000000000011.$proc$/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/ema_filter.sv:44$231'.
+  created $adff cell `$procdff$2199' with positive edge clock and positive level reset.
+Creating register for signal `$paramod\ema_filter\SHIFT=s32'00000000000000000000000000000011.\primed' using process `$paramod\ema_filter\SHIFT=s32'00000000000000000000000000000011.$proc$/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/ema_filter.sv:44$231'.
+  created $adff cell `$procdff$2204' with positive edge clock and positive level reset.
+Creating register for signal `$paramod\ema_filter\SHIFT=s32'00000000000000000000000000000011.\acc' using process `$paramod\ema_filter\SHIFT=s32'00000000000000000000000000000011.$proc$/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/ema_filter.sv:44$231'.
+  created $adff cell `$procdff$2209' with positive edge clock and positive level reset.
+Creating register for signal `\alarm_engine.\active_lo' using process `\alarm_engine.$proc$/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/alarm_engine.sv:73$210'.
+  created $adff cell `$procdff$2214' with positive edge clock and positive level reset.
+Creating register for signal `\alarm_engine.\latch_lo' using process `\alarm_engine.$proc$/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/alarm_engine.sv:73$210'.
+  created $adff cell `$procdff$2219' with positive edge clock and positive level reset.
+Creating register for signal `\alarm_engine.\cnt_lo' using process `\alarm_engine.$proc$/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/alarm_engine.sv:73$210'.
+  created $adff cell `$procdff$2224' with positive edge clock and positive level reset.
+Creating register for signal `\alarm_engine.\active_hi' using process `\alarm_engine.$proc$/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/alarm_engine.sv:38$197'.
+  created $adff cell `$procdff$2229' with positive edge clock and positive level reset.
+Creating register for signal `\alarm_engine.\latch_hi' using process `\alarm_engine.$proc$/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/alarm_engine.sv:38$197'.
+  created $adff cell `$procdff$2234' with positive edge clock and positive level reset.
+Creating register for signal `\alarm_engine.\cnt_hi' using process `\alarm_engine.$proc$/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/alarm_engine.sv:38$197'.
+  created $adff cell `$procdff$2239' with positive edge clock and positive level reset.
+Creating register for signal `$paramod$7ad91cb4a00e7f80cf930fd17c51f82b06b63f61\uart_rx.\data' using process `$paramod$7ad91cb4a00e7f80cf930fd17c51f82b06b63f61\uart_rx.$proc$/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/uart.sv:33$281'.
+  created $dff cell `$procdff$2246' with positive edge clock.
+Creating register for signal `$paramod$7ad91cb4a00e7f80cf930fd17c51f82b06b63f61\uart_rx.\valid' using process `$paramod$7ad91cb4a00e7f80cf930fd17c51f82b06b63f61\uart_rx.$proc$/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/uart.sv:33$281'.
+  created $adff cell `$procdff$2251' with positive edge clock and positive level reset.
+Creating register for signal `$paramod$7ad91cb4a00e7f80cf930fd17c51f82b06b63f61\uart_rx.\state' using process `$paramod$7ad91cb4a00e7f80cf930fd17c51f82b06b63f61\uart_rx.$proc$/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/uart.sv:33$281'.
+  created $adff cell `$procdff$2256' with positive edge clock and positive level reset.
+Creating register for signal `$paramod$7ad91cb4a00e7f80cf930fd17c51f82b06b63f61\uart_rx.\shreg' using process `$paramod$7ad91cb4a00e7f80cf930fd17c51f82b06b63f61\uart_rx.$proc$/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/uart.sv:33$281'.
+  created $adff cell `$procdff$2261' with positive edge clock and positive level reset.
+Creating register for signal `$paramod$7ad91cb4a00e7f80cf930fd17c51f82b06b63f61\uart_rx.\cnt' using process `$paramod$7ad91cb4a00e7f80cf930fd17c51f82b06b63f61\uart_rx.$proc$/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/uart.sv:33$281'.
+  created $adff cell `$procdff$2266' with positive edge clock and positive level reset.
+Creating register for signal `$paramod$7ad91cb4a00e7f80cf930fd17c51f82b06b63f61\uart_rx.\bitidx' using process `$paramod$7ad91cb4a00e7f80cf930fd17c51f82b06b63f61\uart_rx.$proc$/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/uart.sv:33$281'.
+  created $adff cell `$procdff$2271' with positive edge clock and positive level reset.
+Creating register for signal `$paramod$7ad91cb4a00e7f80cf930fd17c51f82b06b63f61\uart_rx.\rx_sync' using process `$paramod$7ad91cb4a00e7f80cf930fd17c51f82b06b63f61\uart_rx.$proc$/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/uart.sv:33$281'.
+  created $adff cell `$procdff$2276' with positive edge clock and positive level reset.
+Creating register for signal `$paramod$7ad91cb4a00e7f80cf930fd17c51f82b06b63f61\uart_rx.\rx_prev' using process `$paramod$7ad91cb4a00e7f80cf930fd17c51f82b06b63f61\uart_rx.$proc$/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/uart.sv:33$281'.
+  created $adff cell `$procdff$2281' with positive edge clock and positive level reset.
+
+9.10. Executing PROC_MEMWR pass (convert process memory writes to cells).
+
+9.11. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Removing empty process `cold_chain_monitor.$proc$/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/cold_chain_monitor.sv:312$188'.
+Found and cleaned up 15 empty switches in `\cold_chain_monitor.$proc$/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/cold_chain_monitor.sv:314$134'.
+Removing empty process `cold_chain_monitor.$proc$/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/cold_chain_monitor.sv:314$134'.
+Found and cleaned up 2 empty switches in `\cold_chain_monitor.$proc$/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/cold_chain_monitor.sv:289$124'.
+Removing empty process `cold_chain_monitor.$proc$/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/cold_chain_monitor.sv:289$124'.
+Found and cleaned up 8 empty switches in `\cold_chain_monitor.$proc$/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/cold_chain_monitor.sv:204$60'.
+Removing empty process `cold_chain_monitor.$proc$/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/cold_chain_monitor.sv:204$60'.
+Found and cleaned up 7 empty switches in `\cold_chain_monitor.$proc$/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/cold_chain_monitor.sv:172$34'.
+Removing empty process `cold_chain_monitor.$proc$/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/cold_chain_monitor.sv:172$34'.
+Found and cleaned up 5 empty switches in `\cold_chain_monitor.$proc$/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/cold_chain_monitor.sv:130$29'.
+Removing empty process `cold_chain_monitor.$proc$/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/cold_chain_monitor.sv:130$29'.
+Found and cleaned up 4 empty switches in `$paramod$7ad91cb4a00e7f80cf930fd17c51f82b06b63f61\uart_tx.$proc$/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/uart.sv:112$275'.
+Removing empty process `$paramod$7ad91cb4a00e7f80cf930fd17c51f82b06b63f61\uart_tx.$proc$/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/uart.sv:112$275'.
+Found and cleaned up 23 empty switches in `$paramod$4f6c0848ffd60b8bc9930340053bca30b5dd2a34\i2c_master.$proc$/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/i2c_master.sv:92$255'.
+Removing empty process `$paramod$4f6c0848ffd60b8bc9930340053bca30b5dd2a34\i2c_master.$proc$/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/i2c_master.sv:92$255'.
+Found and cleaned up 1 empty switch in `$paramod$4f6c0848ffd60b8bc9930340053bca30b5dd2a34\i2c_master.$proc$/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/i2c_master.sv:74$243'.
+Removing empty process `$paramod$4f6c0848ffd60b8bc9930340053bca30b5dd2a34\i2c_master.$proc$/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/i2c_master.sv:74$243'.
+Found and cleaned up 1 empty switch in `$paramod$4f6c0848ffd60b8bc9930340053bca30b5dd2a34\i2c_master.$proc$/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/i2c_master.sv:63$238'.
+Removing empty process `$paramod$4f6c0848ffd60b8bc9930340053bca30b5dd2a34\i2c_master.$proc$/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/i2c_master.sv:63$238'.
+Found and cleaned up 3 empty switches in `$paramod\ema_filter\SHIFT=s32'00000000000000000000000000000011.$proc$/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/ema_filter.sv:44$231'.
+Removing empty process `$paramod\ema_filter\SHIFT=s32'00000000000000000000000000000011.$proc$/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/ema_filter.sv:44$231'.
+Found and cleaned up 8 empty switches in `\alarm_engine.$proc$/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/alarm_engine.sv:73$210'.
+Removing empty process `alarm_engine.$proc$/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/alarm_engine.sv:73$210'.
+Found and cleaned up 8 empty switches in `\alarm_engine.$proc$/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/alarm_engine.sv:38$197'.
+Removing empty process `alarm_engine.$proc$/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/alarm_engine.sv:38$197'.
+Found and cleaned up 7 empty switches in `$paramod$7ad91cb4a00e7f80cf930fd17c51f82b06b63f61\uart_rx.$proc$/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/uart.sv:33$281'.
+Removing empty process `$paramod$7ad91cb4a00e7f80cf930fd17c51f82b06b63f61\uart_rx.$proc$/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/uart.sv:33$281'.
+Cleaned up 92 empty switches.
+
+9.12. Executing OPT_EXPR pass (perform const folding).
+Optimizing module cold_chain_monitor.
+<suppressed ~151 debug messages>
+Optimizing module $paramod$7ad91cb4a00e7f80cf930fd17c51f82b06b63f61\uart_tx.
+<suppressed ~19 debug messages>
+Optimizing module $paramod$4f6c0848ffd60b8bc9930340053bca30b5dd2a34\i2c_master.
+<suppressed ~61 debug messages>
+Optimizing module $paramod\ema_filter\SHIFT=s32'00000000000000000000000000000011.
+<suppressed ~8 debug messages>
+Optimizing module alarm_engine.
+<suppressed ~25 debug messages>
+Optimizing module $paramod$7ad91cb4a00e7f80cf930fd17c51f82b06b63f61\uart_rx.
+<suppressed ~24 debug messages>
+
+10. Executing FLATTEN pass (flatten design).
+Deleting now unused module $paramod$7ad91cb4a00e7f80cf930fd17c51f82b06b63f61\uart_tx.
+Deleting now unused module $paramod$4f6c0848ffd60b8bc9930340053bca30b5dd2a34\i2c_master.
+Deleting now unused module $paramod\ema_filter\SHIFT=s32'00000000000000000000000000000011.
+Deleting now unused module alarm_engine.
+Deleting now unused module $paramod$7ad91cb4a00e7f80cf930fd17c51f82b06b63f61\uart_rx.
+<suppressed ~5 debug messages>
+
+11. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \cold_chain_monitor..
+Removed 256 unused cells and 983 unused wires.
+<suppressed ~331 debug messages>

@@ -1,0 +1,935 @@
+// DESCRIPTION: Verilator output: Waivers generated with --waiver-output
+
+`verilator_config
+
+// Below are suggested waivers. You have three options:
+//   1. Fix the reason for the linter warning in the Verilog sources
+//   2. Keep the waiver permanently if you are sure it is okay
+//   3. Keep the waiver temporarily to suppress the output
+
+// lint_off -rule PINCONNECTEMPTY -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/cold_chain_monitor.sv" -match "Instance pin connected by name with empty reference: 'busy'*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/24be00beef1b48889f972967b82349e5.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule WIDTHTRUNC -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/uart.sv" -match "Operator VAR 'DIV' expects 16 bits on the Initial value, but Initial value's DIVS generates 32 bits.*"
+
+// lint_off -rule WIDTHTRUNC -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/uart.sv" -match "Operator VAR 'DIV' expects 16 bits on the Initial value, but Initial value's DIVS generates 32 bits.*"
+
+// lint_off -rule WIDTHTRUNC -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/i2c_master.sv" -match "Operator VAR 'BITMAX' expects 16 bits on the Initial value, but Initial value's SUB generates 32 bits.*"
+
+// lint_off -rule WIDTHTRUNC -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/i2c_master.sv" -match "Operator VAR 'HALF' expects 16 bits on the Initial value, but Initial value's MULS generates 32 bits.*"
+
+// lint_off -rule WIDTHEXPAND -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/i2c_master.sv" -match "Operator LT expects 32 bits on the LHS, but LHS's VARREF 't' generates 16 bits.*"
+
+// lint_off -rule WIDTHEXPAND -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/cold_chain_monitor.sv" -match "Operator EQ expects 9 bits on the RHS, but RHS's CONST '8'h4' generates 8 bits.*"
+
+// lint_off -rule WIDTHEXPAND -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/cold_chain_monitor.sv" -match "Operator EQ expects 9 bits on the RHS, but RHS's CONST '8'h8' generates 8 bits.*"
+
+// lint_off -rule WIDTHEXPAND -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/cold_chain_monitor.sv" -match "Operator CASE expects 9 bits on the Case Item, but Case Item's CONST '8'h4' generates 8 bits.*"
+
+// lint_off -rule WIDTHEXPAND -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/cold_chain_monitor.sv" -match "Operator CASE expects 9 bits on the Case Item, but Case Item's CONST '8'hc' generates 8 bits.*"
+
+// lint_off -rule WIDTHEXPAND -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/cold_chain_monitor.sv" -match "Operator CASE expects 9 bits on the Case Item, but Case Item's CONST '8'h10' generates 8 bits.*"
+
+// lint_off -rule WIDTHEXPAND -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/cold_chain_monitor.sv" -match "Operator CASE expects 9 bits on the Case Item, but Case Item's CONST '8'h3c' generates 8 bits.*"
+
+// lint_off -rule WIDTHEXPAND -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/cold_chain_monitor.sv" -match "Operator CASE expects 9 bits on the Case Item, but Case Item's CONST '8'h40' generates 8 bits.*"
+
+// lint_off -rule WIDTHEXPAND -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/cold_chain_monitor.sv" -match "Operator CASE expects 9 bits on the Case Item, but Case Item's CONST '8'h4c' generates 8 bits.*"
+
+// lint_off -rule WIDTHEXPAND -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/cold_chain_monitor.sv" -match "Operator CASE expects 9 bits on the Case Item, but Case Item's CONST '8'hfc' generates 8 bits.*"
+
+// lint_off -rule WIDTHEXPAND -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/cold_chain_monitor.sv" -match "Operator GTE expects 32 bits on the LHS, but LHS's VARREF 'ms_div' generates 16 bits.*"
+
+// lint_off -rule UNUSEDSIGNAL -file "*/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/src/cold_chain_monitor.sv" -match "Bits of signal are not used: 'word'[3:0]*"
+

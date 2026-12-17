@@ -1,0 +1,119 @@
+Reading timing models for corner nom_tt_025C_1v80…
+Reading timing library for the 'nom_tt_025C_1v80' corner at '/home/diffarydk/.ciel/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib'…
+Reading OpenROAD database at '/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/21-openroad-generatepdn/cold_chain_monitor.odb'…
+Reading design constraints file at '/nix/store/1pkfh3p98m8i3jp642n3bznpjfq65i6m-python3-3.13.9-env/lib/python3.13/site-packages/librelane/scripts/base.sdc'…
+[INFO] Using clock clk…
+[INFO] Setting output delay to: 4.0
+[INFO] Setting input delay to: 4.0
+[INFO] Setting load to: 0.033442
+[INFO] Setting clock uncertainty to: 0.25
+[INFO] Setting clock transition to: 0.1499999999999999944488848768742172978818416595458984375
+[INFO] Setting timing derate to: 5.0%
++ global_placement -density 0.5 -skip_io -pad_right 0 -pad_left 0 -init_wirelength_coef 0.25
+[INFO GPL-0001] ---- Initialize GPL Main Data Structures
+[INFO GPL-0002] DBU: 1000
+[INFO GPL-0003] SiteSize: (  0.460  2.720 ) um
+[INFO GPL-0004] CoreBBox: (  5.520 10.880 ) ( 326.140 329.120 ) um
+[INFO GPL-0036] Movable instances area:      41183.248 um^2
+[INFO GPL-0037] Total instances area:        43848.304 um^2
+[INFO GPL-0035] Pin density area adjust:      5693.357 um^2
+[INFO GPL-0032] ---- Initialize Region: Top-level
+[INFO GPL-0006] Number of instances:              4854
+[INFO GPL-0007] Movable instances:                3192
+[INFO GPL-0008] Fixed instances:                  1662
+[INFO GPL-0009] Dummy instances:                     0
+[INFO GPL-0010] Number of nets:                   3196
+[INFO GPL-0011] Number of pins:                  12876
+[INFO GPL-0012] Die BBox:  (  0.000  0.000 ) ( 331.910 342.630 ) um
+[INFO GPL-0013] Core BBox: (  5.520 10.880 ) ( 326.140 329.120 ) um
+[INFO GPL-0016] Core area:                  102034.109 um^2
+[INFO GPL-0014] Region name: top-level.
+[INFO GPL-0015] Region area:                102034.109 um^2
+[INFO GPL-0017] Fixed instances area:         2665.056 um^2
+[INFO GPL-0018] Movable instances area:      46876.605 um^2
+[INFO GPL-0019] Utilization:                    47.174 %
+[INFO GPL-0020] Standard cells area:         46876.605 um^2
+[INFO GPL-0021] Large instances area:            0.000 um^2
+[INFO GPL-0005] ---- Execute Conjugate Gradient Initial Placement.
+[INFO GPL-0051] Source of initial instance position counters:
+	Odb location = 0	Core center = 3192	Region center = 0
+[INFO GPL-0033] ---- Initialize Nesterov Region: Top-level
+[INFO GPL-0023] Placement target density:       0.5000
+[INFO GPL-0024] Movable insts average area:     14.686 um^2
+[INFO GPL-0025] Ideal bin area:                 29.371 um^2
+[INFO GPL-0026] Ideal bin count:                  3473
+[INFO GPL-0027] Total bin area:             102034.109 um^2
+[INFO GPL-0028] Bin count (X, Y):          32 ,     32
+[INFO GPL-0029] Bin size (W * H):      10.019 *  9.945 um
+[INFO GPL-0030] Number of bins:                   1024
+[INFO GPL-0007] ---- Execute Nesterov Global Placement.
+[INFO GPL-0031] HPWL: Half-Perimeter Wirelength
+Iteration | Overflow |     HPWL (um) |  HPWL(%) |   Penalty | Group
+---------------------------------------------------------------
+        0 |   0.9957 |  1.132623e+04 |   +0.00% |  4.04e-15 |      
+       10 |   0.9943 |  8.230590e+03 |  -27.33% |  6.58e-15 |      
+       20 |   0.9915 |  8.163421e+03 |   -0.82% |  1.07e-14 |      
+       30 |   0.9915 |  8.148390e+03 |   -0.18% |  1.75e-14 |      
+       40 |   0.9915 |  8.142686e+03 |   -0.07% |  2.84e-14 |      
+       50 |   0.9915 |  8.141081e+03 |   -0.02% |  4.63e-14 |      
+       60 |   0.9915 |  8.141547e+03 |   +0.01% |  7.54e-14 |      
+       70 |   0.9915 |  8.145615e+03 |   +0.05% |  1.23e-13 |      
+       80 |   0.9914 |  8.159409e+03 |   +0.17% |  2.00e-13 |      
+       90 |   0.9910 |  8.199251e+03 |   +0.49% |  3.26e-13 |      
+      100 |   0.9891 |  8.294485e+03 |   +1.16% |  5.31e-13 |      
+      110 |   0.9842 |  8.520792e+03 |   +2.73% |  8.65e-13 |      
+      120 |   0.9792 |  9.013531e+03 |   +5.78% |  1.41e-12 |      
+      130 |   0.9737 |  1.004095e+04 |  +11.40% |  2.30e-12 |      
+      140 |   0.9637 |  1.218565e+04 |  +21.36% |  3.74e-12 |      
+      150 |   0.9428 |  1.597769e+04 |  +31.12% |  6.09e-12 |      
+      160 |   0.9245 |  2.045097e+04 |  +28.00% |  9.91e-12 |      
+      170 |   0.8967 |  2.407146e+04 |  +17.70% |  1.61e-11 |      
+      180 |   0.8770 |  2.712314e+04 |  +12.68% |  2.63e-11 |      
+      190 |   0.8450 |  3.181363e+04 |  +17.29% |  4.28e-11 |      
+      200 |   0.8018 |  3.652657e+04 |  +14.81% |  6.96e-11 |      
+      210 |   0.7709 |  4.060931e+04 |  +11.18% |  1.13e-10 |      
+      220 |   0.7333 |  4.512600e+04 |  +11.12% |  1.85e-10 |      
+      230 |   0.6915 |  4.944168e+04 |   +9.56% |  3.01e-10 |      
+      240 |   0.6519 |  5.355733e+04 |   +8.32% |  4.89e-10 |      
+      250 |   0.6013 |  5.809226e+04 |   +8.47% |  7.97e-10 |      
+      260 |   0.5570 |  6.225789e+04 |   +7.17% |  1.30e-09 |      
+      270 |   0.5133 |  6.640352e+04 |   +6.66% |  2.11e-09 |      
+      280 |   0.4594 |  6.989878e+04 |   +5.26% |  3.44e-09 |      
+      290 |   0.4070 |  7.258975e+04 |   +3.85% |  5.60e-09 |      
+      300 |   0.3552 |  7.502984e+04 |   +3.36% |  9.12e-09 |      
+      310 |   0.3120 |  7.558292e+04 |   +0.74% |  1.37e-08 |      
+      320 |   0.2848 |  7.617734e+04 |   +0.79% |  2.02e-08 |      
+      330 |   0.2594 |  7.689066e+04 |   +0.94% |  2.97e-08 |      
+      340 |   0.2296 |  7.718015e+04 |   +0.38% |  4.38e-08 |      
+      350 |   0.2036 |  7.751277e+04 |   +0.43% |  6.45e-08 |      
+      360 |   0.1780 |  7.772708e+04 |   +0.28% |  9.51e-08 |      
+      370 |   0.1535 |  7.797285e+04 |   +0.32% |  1.40e-07 |      
+      380 |   0.1319 |  7.821300e+04 |   +0.31% |  2.06e-07 |      
+      390 |   0.1097 |  7.852456e+04 |   +0.40% |  3.04e-07 |      
+      396 |   0.0991 |  7.863760e+04 |          |  3.99e-07 |      
+---------------------------------------------------------------
+[INFO GPL-1001] Global placement finished at iteration 396
+[INFO GPL-1002] Placed Cell Area            46876.6050
+[INFO GPL-1003] Available Free Area         99369.0528
+[INFO GPL-1004] Minimum Feasible Density        0.4800 (cell_area / free_area)
+[INFO GPL-1006]   Suggested Target Densities:
+[INFO GPL-1007]     - For 90% usage of free space: 0.5242
+[INFO GPL-1008]     - For 80% usage of free space: 0.5897
+[INFO GPL-1009]     - For 50% usage of free space: 0.9435
+[INFO GPL-1014] Final placement area: 46876.60 (+0.00%)
+Setting global connections for newly added cells…
+[INFO] Setting global connections...
+[INFO ODB-0403] 0 connections made, 0 conflicts skipped.
+Updating metrics…
+Cell type report:                       Count       Area
+  Fill cell                               234     878.34
+  Tap cell                               1428    1786.71
+  Inverter                                129     484.21
+  Sequential cell                         728   18933.16
+  Multi-Input combinational cell         2335   21765.88
+  Total                                  4854   43848.30
+Writing OpenROAD database to '/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/24-openroad-globalplacementskipio/cold_chain_monitor.odb'…
+Writing netlist to '/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/24-openroad-globalplacementskipio/cold_chain_monitor.nl.v'…
+Writing powered netlist to '/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/24-openroad-globalplacementskipio/cold_chain_monitor.pnl.v'…
+Writing layout to '/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/24-openroad-globalplacementskipio/cold_chain_monitor.def'…
+Writing timing constraints to '/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/24-openroad-globalplacementskipio/cold_chain_monitor.sdc'…

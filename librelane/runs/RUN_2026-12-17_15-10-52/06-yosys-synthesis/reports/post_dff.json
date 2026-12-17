@@ -1,0 +1,67 @@
+{
+   "creator": "Yosys 0.62 (git sha1 7326bb7d6641500ecb285c291a54a662cb1e76cf, clang++ 21.1.2 -fPIC -O3)",
+   "invocation": "stat -json -liberty /home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/tmp/4783f42ac1c94fdd95de7737ec1505fc.lib ",
+   "modules": {
+      "\\cold_chain_monitor": {
+         "num_wires":         5210,
+         "num_wire_bits":     6652,
+         "num_pub_wires":     97,
+         "num_pub_wire_bits": 964,
+         "num_ports":         9,
+         "num_port_bits":     9,
+         "num_memories":      0,
+         "num_memory_bits":   0,
+         "num_processes":     0,
+         "num_cells":         6186,
+         "num_submodules":       0,
+         "area":              18933.158400,
+         "sequential_area":    18933.158400,
+         "num_cells_by_type": {
+            "$_ANDNOT_": 1882,
+            "$_AND_": 132,
+            "$_MUX_": 1165,
+            "$_NAND_": 225,
+            "$_NOR_": 165,
+            "$_NOT_": 207,
+            "$_ORNOT_": 196,
+            "$_OR_": 1020,
+            "$_XNOR_": 128,
+            "$_XOR_": 338,
+            "sky130_fd_sc_hd__dfrtp_2": 653,
+            "sky130_fd_sc_hd__dfstp_2": 36,
+            "sky130_fd_sc_hd__dfxtp_2": 39
+         }
+      }
+   },
+      "design": {
+         "num_wires":         5210,
+         "num_wire_bits":     6652,
+         "num_pub_wires":     97,
+         "num_pub_wire_bits": 964,
+         "num_ports":         9,
+         "num_port_bits":     9,
+         "num_memories":      0,
+         "num_memory_bits":   0,
+         "num_processes":     0,
+         "num_cells":         6186,
+         "num_submodules":       0,
+         "area":              18933.158400,
+         "sequential_area":    18933.158400,
+         "num_cells_by_type": {
+            "$_ANDNOT_": 1882,
+            "$_AND_": 132,
+            "$_MUX_": 1165,
+            "$_NAND_": 225,
+            "$_NOR_": 165,
+            "$_NOT_": 207,
+            "$_ORNOT_": 196,
+            "$_OR_": 1020,
+            "$_XNOR_": 128,
+            "$_XOR_": 338,
+            "sky130_fd_sc_hd__dfrtp_2": 653,
+            "sky130_fd_sc_hd__dfstp_2": 36,
+            "sky130_fd_sc_hd__dfxtp_2": 39
+         }
+      }
+}
+

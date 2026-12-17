@@ -1,0 +1,17 @@
+// temp_vectors.hex -- temperature boundary vectors
+// Format : one 16-bit TMP102 temperature register word per line,
+//          4 hex digits, big-endian, 12-bit left-aligned
+//          (1 LSB = 0.0625 degC). Apply to the sensor model in order.
+// Contents: values exactly at the low_warn (2.0 C) and high_warn (8.0 C)
+//          boundaries and +/-1 LSB around them.
+// Note   : TMP102 address/pointer/format assumed 0x48 / 0x00 / 12-bit
+//          big-endian -- NEEDS DATASHEET VERIFICATION.
+
+01F0
+0200
+0210
+07F0
+0800
+0810
+0400
+0400

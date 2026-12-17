@@ -1,0 +1,47 @@
+148. Printing statistics.
+
+=== cold_chain_monitor ===
+
+        +----------Local Count, excluding submodules.
+        | 
+     4664 wires
+     6106 wire bits
+       97 public wires
+      964 public wire bits
+        9 ports
+        9 port bits
+     5640 cells
+     1882   $_ANDNOT_
+      132   $_AND_
+      477   $_DFFE_PN0P_
+        1   $_DFFE_PN1N_
+       29   $_DFFE_PN1P_
+       39   $_DFFE_PP_
+      176   $_DFF_PN0_
+        6   $_DFF_PN1_
+      619   $_MUX_
+      225   $_NAND_
+      165   $_NOR_
+      207   $_NOT_
+      196   $_ORNOT_
+     1020   $_OR_
+      128   $_XNOR_
+      338   $_XOR_
+
+   Area for cell type $_ANDNOT_ is unknown!
+   Area for cell type $_AND_ is unknown!
+   Area for cell type $_DFFE_PN0P_ is unknown!
+   Area for cell type $_DFFE_PN1N_ is unknown!
+   Area for cell type $_DFFE_PN1P_ is unknown!
+   Area for cell type $_DFFE_PP_ is unknown!
+   Area for cell type $_DFF_PN0_ is unknown!
+   Area for cell type $_DFF_PN1_ is unknown!
+   Area for cell type $_MUX_ is unknown!
+   Area for cell type $_NAND_ is unknown!
+   Area for cell type $_NOR_ is unknown!
+   Area for cell type $_NOT_ is unknown!
+   Area for cell type $_ORNOT_ is unknown!
+   Area for cell type $_OR_ is unknown!
+   Area for cell type $_XNOR_ is unknown!
+   Area for cell type $_XOR_ is unknown!
+

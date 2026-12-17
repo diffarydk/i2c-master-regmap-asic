@@ -1,0 +1,24 @@
+// alarm_expect.hex -- expected STATUS alarm bits for alarm_temp.hex
+// Format : one 32-bit expected STATUS word per line, 8 hex digits,
+//          little-endian value (as read from the STATUS register).
+// Mask   : only alarm/latch bits are meaningful:
+//          bit9  ALARM_LOW_WARN, bit10 ALARM_HIGH_WARN,
+//          bit13 ANY_ALARM, bit16 LATCH_LOW_WARN, bit17 LATCH_HIGH_WARN.
+// Pair   : line i corresponds to line i of alarm_temp.hex.
+
+00000000
+00000000
+00000000
+00022400
+00022400
+00022400
+00022400
+00020000
+00020000
+00032200
+00032200
+00032200
+00032200
+00030000
+00030000
+00030000

@@ -1,0 +1,165 @@
+VERSION 5.7 ;
+  NOWIREEXTENSIONATPIN ON ;
+  DIVIDERCHAR "/" ;
+  BUSBITCHARS "[]" ;
+MACRO cold_chain_monitor
+  CLASS BLOCK ;
+  FOREIGN cold_chain_monitor ;
+  ORIGIN 0.000 0.000 ;
+  SIZE 331.910 BY 342.630 ;
+  PIN VGND
+    DIRECTION INOUT ;
+    USE GROUND ;
+    PORT
+      LAYER met4 ;
+        RECT 24.340 10.640 25.940 329.360 ;
+    END
+    PORT
+      LAYER met4 ;
+        RECT 177.940 10.640 179.540 329.360 ;
+    END
+    PORT
+      LAYER met5 ;
+        RECT 5.520 30.030 326.140 31.630 ;
+    END
+    PORT
+      LAYER met5 ;
+        RECT 5.520 183.210 326.140 184.810 ;
+    END
+  END VGND
+  PIN VPWR
+    DIRECTION INOUT ;
+    USE POWER ;
+    PORT
+      LAYER met4 ;
+        RECT 21.040 10.640 22.640 329.360 ;
+    END
+    PORT
+      LAYER met4 ;
+        RECT 174.640 10.640 176.240 329.360 ;
+    END
+    PORT
+      LAYER met5 ;
+        RECT 5.520 26.730 326.140 28.330 ;
+    END
+    PORT
+      LAYER met5 ;
+        RECT 5.520 179.910 326.140 181.510 ;
+    END
+  END VPWR
+  PIN alarm_hi
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    ANTENNADIFFAREA 0.702900 ;
+    PORT
+      LAYER met2 ;
+        RECT 209.850 0.000 210.130 0.280 ;
+    END
+  END alarm_hi
+  PIN alarm_lo
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    ANTENNADIFFAREA 0.702900 ;
+    PORT
+      LAYER met2 ;
+        RECT 203.410 0.000 203.690 0.280 ;
+    END
+  END alarm_lo
+  PIN clk
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    ANTENNAGATEAREA 0.852000 ;
+    PORT
+      LAYER met3 ;
+        RECT 0.000 321.000 0.600 321.600 ;
+    END
+  END clk
+  PIN rst_n
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    ANTENNAGATEAREA 0.213000 ;
+    PORT
+      LAYER met3 ;
+        RECT 0.000 319.640 0.600 320.240 ;
+    END
+  END rst_n
+  PIN rx
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    ANTENNAGATEAREA 0.213000 ;
+    PORT
+      LAYER met3 ;
+        RECT 0.000 68.040 0.600 68.640 ;
+    END
+  END rx
+  PIN scl_oe
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    ANTENNADIFFAREA 0.702900 ;
+    PORT
+      LAYER met2 ;
+        RECT 99.450 342.350 99.730 342.630 ;
+    END
+  END scl_oe
+  PIN sda_i
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    ANTENNAGATEAREA 0.213000 ;
+    PORT
+      LAYER met2 ;
+        RECT 145.450 342.350 145.730 342.630 ;
+    END
+  END sda_i
+  PIN sda_oe
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    ANTENNADIFFAREA 0.702900 ;
+    PORT
+      LAYER met2 ;
+        RECT 137.170 342.350 137.450 342.630 ;
+    END
+  END sda_oe
+  PIN tx
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    ANTENNADIFFAREA 0.702900 ;
+    PORT
+      LAYER met2 ;
+        RECT 211.690 342.350 211.970 342.630 ;
+    END
+  END tx
+  OBS
+      LAYER nwell ;
+        RECT 5.330 10.795 326.330 329.310 ;
+      LAYER li1 ;
+        RECT 5.520 10.795 326.140 329.205 ;
+      LAYER met1 ;
+        RECT 3.290 10.640 326.140 329.760 ;
+      LAYER met2 ;
+        RECT 3.310 342.070 99.170 342.350 ;
+        RECT 100.010 342.070 136.890 342.350 ;
+        RECT 137.730 342.070 145.170 342.350 ;
+        RECT 146.010 342.070 211.410 342.350 ;
+        RECT 212.250 342.070 323.280 342.350 ;
+        RECT 3.310 0.560 323.280 342.070 ;
+        RECT 3.310 0.280 203.130 0.560 ;
+        RECT 203.970 0.280 209.570 0.560 ;
+        RECT 210.410 0.280 323.280 0.560 ;
+      LAYER met3 ;
+        RECT 0.600 322.000 316.415 329.285 ;
+        RECT 1.000 319.240 316.415 322.000 ;
+        RECT 0.600 69.040 316.415 319.240 ;
+        RECT 1.000 67.640 316.415 69.040 ;
+        RECT 0.600 10.715 316.415 67.640 ;
+      LAYER met4 ;
+        RECT 23.295 28.055 23.940 318.065 ;
+        RECT 26.340 28.055 174.240 318.065 ;
+        RECT 176.640 28.055 177.540 318.065 ;
+        RECT 179.940 28.055 316.185 318.065 ;
+      LAYER met5 ;
+        RECT 116.500 186.410 228.500 250.700 ;
+        RECT 116.500 126.700 228.500 178.310 ;
+  END
+END cold_chain_monitor
+END LIBRARY
+

@@ -1,0 +1,15 @@
+// i2c_faults.hex -- I2C fault-injection commands
+// Format : one command per line, 4 hex digits = [op:8][count:8].
+//          op = 0x01 -> inject NACK for `count` transactions
+//          op = 0x02 -> inject timeout for `count` transactions
+//          op = 0x00 -> no fault (clean)
+// Usage  : apply one command to the bus before the next sample.
+//          With RETRY_COUNT = 2 (3 attempts), count >= 3 exhausts the
+//          retries and sets the sticky NACK/timeout error bit.
+
+0101
+0103
+0201
+0203
+0102
+0100

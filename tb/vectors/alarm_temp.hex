@@ -1,0 +1,23 @@
+// alarm_temp.hex -- hysteresis/debounce alarm scenario (temperatures)
+// Format : one 16-bit TMP102 temperature word per line (see
+//          temp_vectors.hex). Apply one word per sample, in order.
+// Setup  : CTRL = ENABLE|ALARM_EN (filter off),
+//          ALARM_CFG = hysteresis 1.0 C (16), debounce 2 samples.
+// Pair   : line i corresponds to line i of alarm_expect.hex.
+
+0400
+0400
+0800
+0800
+0780
+0780
+0600
+0600
+0200
+0200
+0280
+0280
+0300
+0300
+0400
+0400

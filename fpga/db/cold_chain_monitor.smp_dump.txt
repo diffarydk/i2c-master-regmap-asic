@@ -1,0 +1,48 @@
+
+State Machine - |fpga_top|cold_chain_monitor:u_core|qstate
+Name qstate.Q_DONE qstate.Q_UPDATE qstate.Q_FILTER qstate.Q_RAW qstate.Q_I2C qstate.Q_IDLE 
+qstate.Q_IDLE 0 0 0 0 0 0 
+qstate.Q_I2C 0 0 0 0 1 1 
+qstate.Q_RAW 0 0 0 1 0 1 
+qstate.Q_FILTER 0 0 1 0 0 1 
+qstate.Q_UPDATE 0 1 0 0 0 1 
+qstate.Q_DONE 1 0 0 0 0 1 
+
+State Machine - |fpga_top|cold_chain_monitor:u_core|resp_st
+Name resp_st.11 resp_st.10 resp_st.01 resp_st.00 
+resp_st.00 0 0 0 0 
+resp_st.01 0 0 1 1 
+resp_st.10 0 1 0 1 
+resp_st.11 1 0 0 1 
+
+State Machine - |fpga_top|cold_chain_monitor:u_core|i2c_master:u_i2c|byte_step
+Name byte_step.011 byte_step.010 byte_step.001 byte_step.000 byte_step.100 
+byte_step.000 0 0 0 0 0 
+byte_step.001 0 0 1 1 0 
+byte_step.010 0 1 0 1 0 
+byte_step.011 1 0 0 1 0 
+byte_step.100 0 0 0 1 1 
+
+State Machine - |fpga_top|cold_chain_monitor:u_core|i2c_master:u_i2c|state
+Name state.S_STOP state.S_SACK state.S_RECV state.S_RSTART state.S_ACK state.S_SEND state.S_START state.S_IDLE state.S_DONE 
+state.S_IDLE 0 0 0 0 0 0 0 0 0 
+state.S_START 0 0 0 0 0 0 1 1 0 
+state.S_SEND 0 0 0 0 0 1 0 1 0 
+state.S_ACK 0 0 0 0 1 0 0 1 0 
+state.S_RSTART 0 0 0 1 0 0 0 1 0 
+state.S_RECV 0 0 1 0 0 0 0 1 0 
+state.S_SACK 0 1 0 0 0 0 0 1 0 
+state.S_STOP 1 0 0 0 0 0 0 1 0 
+state.S_DONE 0 0 0 0 0 0 0 1 1 
+
+State Machine - |fpga_top|cold_chain_monitor:u_core|uart_tx:u_tx|state
+Name state.S_SEND 
+state.S_IDLE 0 
+state.S_SEND 1 
+
+State Machine - |fpga_top|cold_chain_monitor:u_core|uart_rx:u_rx|state
+Name state.S_STOP state.S_DATA state.S_START state.S_IDLE 
+state.S_IDLE 0 0 0 0 
+state.S_START 0 0 1 1 
+state.S_DATA 0 1 0 1 
+state.S_STOP 1 0 0 1 

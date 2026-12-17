@@ -1,0 +1,19 @@
+// uart_oob.hex -- UART out-of-range header vectors
+// Format : one UART byte per line, 2 hex digits, in transmission order
+//          (same framing as uart_frames.hex).
+// Contents:
+//   read  header 0x40 (addr 0x100)  -> reply 00 00 00 00
+//   read  header 0x7F (addr 0x1FC)  -> reply 00 00 00 00
+//   write header 0xC0 (addr 0x100) + 4 data bytes -> consumed, ignored
+//   read  header 0x00 (addr 0x000)  -> reply 31 48 43 43 (ID)
+// Expect : no error; frame synchronisation is preserved after the
+//          out-of-range write.
+
+40
+7F
+C0
+44
+33
+22
+11
+00

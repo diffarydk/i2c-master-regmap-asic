@@ -1,0 +1,34 @@
+// uart_frames.hex -- UART register-access byte stream
+// Format : one UART byte per line, 2 hex digits, in transmission order
+//          (LSB first on the wire, 115200 8N1).
+// Frames :
+//   Write: [0x80 | (addr>>2)] [d0] [d1] [d2] [d3]  (LE data, no reply)
+//   Read : [addr>>2]                                 (reply: 4 bytes LE)
+// Contents: write SCRATCH=0x11223344, read SCRATCH, write CTRL,
+//          write SAMPLE_PERIOD=1000, read ID, read STATUS,
+//          write CTRL|SAMPLE_START, read TEMP_RAW.
+
+BF
+44
+33
+22
+11
+3F
+81
+21
+00
+00
+00
+83
+E8
+03
+00
+00
+00
+02
+81
+25
+00
+00
+00
+08

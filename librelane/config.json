@@ -1,0 +1,17 @@
+{
+  "DESIGN_NAME": "cold_chain_monitor",
+  "VERILOG_FILES": [
+    "dir::../src/uart.sv",
+    "dir::../src/ema_filter.sv",
+    "dir::../src/alarm_engine.sv",
+    "dir::../src/i2c_master.sv",
+    "dir::../src/cold_chain_monitor.sv"
+  ],
+  "VERILOG_INCLUDE_DIRS": [
+    "dir::../src"
+  ],
+  "CLOCK_PORT": "clk",
+  "CLOCK_PERIOD": 20.0,
+  "FP_CORE_UTIL": 40,
+  "PL_TARGET_DENSITY_PCT": 50
+}

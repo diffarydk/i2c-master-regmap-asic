@@ -1,18 +1,17 @@
-"""Fixed-point helpers for the Cold-Chain I2C Master golden model.
+"""Fixed-point helpers for the slim Cold-Chain I2C Master golden model.
 
 Temperature values inside the hardware-mapped pipeline use signed Q8.8
 (1 LSB = 1/256 degC, range -128.0 .. +127.996 degC).
 
-The helpers in this module intentionally use arithmetic right shift
-(floor toward -infinity) and truncating division (toward zero), matching
-the bit-exact behaviour expected from synthesizable RTL.
+The helpers intentionally use arithmetic right shift (floor toward -infinity),
+matching the bit-exact behaviour expected from synthesizable RTL.
 """
 
 from __future__ import annotations
 
 Q8_8_FRAC_BITS = 8
 Q8_8_SCALE = 1 << Q8_8_FRAC_BITS  # 256
-Q4_4_SCALE = 16  # 1/16 degC, used by hysteresis and slew-limit fields
+Q4_4_SCALE = 16  # 1/16 degC, used by the alarm hysteresis field
 
 S16_MIN = -(1 << 15)
 S16_MAX = (1 << 15) - 1
@@ -43,6 +42,19 @@ def sat_s16(value: int) -> int:
         return S16_MAX
     if value < S16_MIN:
         return S16_MIN
+    return value
+
+
+def sat_s(value: int, bits: int) -> int:
+    """Saturate an integer to a signed ``bits``-wide range."""
+    if bits < 1:
+        raise ValueError("bits must be positive")
+    lo = -(1 << (bits - 1))
+    hi = (1 << (bits - 1)) - 1
+    if value > hi:
+        return hi
+    if value < lo:
+        return lo
     return value
 
 
@@ -82,21 +94,3 @@ def asr(value: int, shift: int) -> int:
     if shift == 0:
         return value
     return value >> shift
-
-
-def trunc_div(numerator: int, denominator: int) -> int:
-    """Signed integer division truncating toward zero (as a small RTL divider)."""
-    if denominator == 0:
-        raise ZeroDivisionError("division by zero")
-    negative = (numerator < 0) ^ (denominator < 0)
-    result = abs(numerator) // abs(denominator)
-    return -result if negative else result
-
-
-def clamp(value: int, low: int, high: int) -> int:
-    """Clamp value into the inclusive [low, high] interval."""
-    if value < low:
-        return low
-    if value > high:
-        return high
-    return value

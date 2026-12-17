@@ -1,0 +1,45 @@
+{
+	"partitions" : [
+		{
+			"name" : "Top",
+			"pins" : [
+				{
+					"name" : "UART_TX",
+					"strict" : false
+				},
+				{
+					"name" : "LED_ALARM_HI",
+					"strict" : false
+				},
+				{
+					"name" : "LED_ALARM_LO",
+					"strict" : false
+				},
+				{
+					"name" : "LED_HEARTBEAT",
+					"strict" : false
+				},
+				{
+					"name" : "I2C_SDA",
+					"strict" : false
+				},
+				{
+					"name" : "I2C_SCL",
+					"strict" : false
+				},
+				{
+					"name" : "CLOCK_50",
+					"strict" : false
+				},
+				{
+					"name" : "KEY0_RST_N",
+					"strict" : false
+				},
+				{
+					"name" : "UART_RX",
+					"strict" : false
+				}
+			]
+		}
+	]
+}

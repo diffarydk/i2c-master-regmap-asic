@@ -1,0 +1,14 @@
+{
+    "json_h": "/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/05-yosys-jsonheader/cold_chain_monitor.h.json",
+    "nl": "/home/diffarydk/Documents/Kuliah/Tubes/i2c-master-regmap-asic/librelane/runs/RUN_2026-12-17_15-10-52/06-yosys-synthesis/cold_chain_monitor.nl.v",
+    "metrics": {
+        "design__lint_error__count": 0,
+        "design__lint_timing_construct__count": 0,
+        "design__lint_warning__count": 463,
+        "design__inferred_latch__count": 0,
+        "design__instance__count": 3192,
+        "design__instance__area": 41183.248,
+        "design__instance_unmapped__count": 0,
+        "synthesis__check_error__count": 0
+    }
+}

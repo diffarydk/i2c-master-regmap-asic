@@ -1,0 +1,23 @@
+// alarm_thresh.hex -- alarm threshold write/read vectors (UART bytes)
+// Format : one UART byte per line, 2 hex digits, in transmission order
+//          (same framing as uart_frames.hex).
+// Contents:
+//   write ALARM_LOW_WARN  = 3.0 C  (0x00000300)
+//   write ALARM_HIGH_WARN = 5.0 C  (0x00000500)
+//   read  ALARM_LOW_WARN  -> 00 03 00 00
+//   read  ALARM_HIGH_WARN -> 00 05 00 00
+// Note   : thresholds are signed Q8.8, sign-extended in 32 bits; writes
+//          saturate to 16 bits.
+
+8F
+00
+03
+00
+00
+90
+00
+05
+00
+00
+0F
+10

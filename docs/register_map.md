@@ -1,5 +1,9 @@
 # Register Map — Cold-Chain I2C Master Monitor
 
+> **Catatan:** dokumen ini menjelaskan **model penuh** (referensi, kini
+> disimpan di `reference/golden_model_original/`). Register map final untuk
+> desain ASIC yang dirampingkan ada di `docs/bab3_spesifikasi.md`.
+
 Spesifikasi register map untuk golden model dan implementasi RTL (FPGA / ASIC
 LibreLane). Seluruh register berukuran 32-bit, word-aligned (4-byte), alamat
 8-bit. Pada antarmuka host byte-level, data 32-bit ditransfer little-endian
